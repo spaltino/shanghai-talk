@@ -262,6 +262,37 @@
   .fs .dots i{width:5px; height:5px; border-radius:50%; background:#d6d9de}
   .fs .dots i.on{background:#111; width:14px; border-radius:3px}
 
+  /* ---------- 준비물 (쿠팡 파트너스) ---------- */
+  .shop{
+    margin:22px 0 0; padding:16px 14px 14px; border-radius:var(--radius);
+    background:linear-gradient(160deg, rgba(255,138,61,.09), rgba(47,211,164,.05));
+    border:1px solid var(--line);
+  }
+  .shop-head{max-width:520px; margin:0 auto 12px; text-align:center}
+  .shop-kicker{display:block; font-size:10px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; color:var(--dim)}
+  .shop-head h2{margin:6px 0 0; font-size:16.5px; font-weight:800; letter-spacing:-.3px; line-height:1.35}
+  .shop-head p{margin:6px 0 0; font-size:12px; color:var(--muted); line-height:1.55}
+  .shop-head p b{color:var(--ink); font-weight:700}
+  .shop-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; width:100%}
+  .shop-card{
+    display:flex; flex-direction:column; gap:4px; min-width:0;
+    padding:12px 12px 11px; border-radius:14px;
+    background:var(--card); border:1px solid var(--line);
+    text-decoration:none; color:inherit;
+  }
+  .shop-card:active{background:var(--card2); border-color:rgba(255,138,61,.5)}
+  .shop-card .top{display:flex; align-items:center; justify-content:space-between; gap:6px}
+  .shop-card .ico{font-size:19px; line-height:1}
+  .shop-card .tag{
+    font-size:9px; font-weight:800; white-space:nowrap;
+    color:#ffb787; background:rgba(255,138,61,.12);
+    border:1px solid rgba(255,138,61,.3); border-radius:999px; padding:2px 7px;
+  }
+  .shop-card .nm{font-size:13px; font-weight:800; line-height:1.35; letter-spacing:-.2px; overflow-wrap:anywhere}
+  .shop-card .hk{font-size:11px; color:var(--muted); line-height:1.4; overflow-wrap:anywhere; word-break:break-word}
+  .shop-card .cta{margin-top:auto; padding-top:6px; font-size:11px; font-weight:800; color:var(--accent2)}
+  .shop-note{margin:11px 0 0; font-size:10.5px; line-height:1.6; color:var(--dim); text-align:center}
+
   @media (min-width:620px){
     .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
     .card .zh{font-size:24px}
@@ -296,6 +327,48 @@
     <div class="grid" id="placeGrid"></div>
 
     <p class="hint">카드를 누르면 화면 가득 크게 뜹니다.<br>상대방에게 폰을 내밀고 보여주세요. · 인터넷 없이도 열립니다</p>
+
+    <!-- 🎒 준비물 (쿠팡 파트너스) -->
+    <section class="shop" id="prep" aria-labelledby="prepH">
+      <div class="shop-head">
+        <span class="shop-kicker">Before You Fly</span>
+        <h2 id="prepH">🎒 상하이 여행·원정 필수 준비물</h2>
+        <p>중국은 <b>데이터 · 충전 · 보냉</b>이 관건입니다. 출국 전에 이 5가지만 챙기면 현지에서 덜 헤맵니다.</p>
+      </div>
+      <div class="shop-grid">
+        <a class="shop-card" href="https://link.coupang.com/a/i4wQA45kdN" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">📶</span><span class="tag">결제·지도</span></span>
+          <span class="nm">중국 데이터 무제한 (eSIM·유심)</span>
+          <span class="hk">알리페이 · 高德 지도 · 번역 앱</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
+        <a class="shop-card" href="https://link.coupang.com/a/i4wW9sGDDg" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">🔋</span><span class="tag">기내 반입</span></span>
+          <span class="nm">3C 인증 보조배터리</span>
+          <span class="hk">3C 마크 없으면 중국 국내선 반입 제한</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
+        <a class="shop-card" href="https://link.coupang.com/a/i4w2a5Z2FU" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">🔌</span><span class="tag">충전</span></span>
+          <span class="nm">해외 멀티어댑터 (중국형)</span>
+          <span class="hk">중국 콘센트는 I형(220V)</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
+        <a class="shop-card" href="https://link.coupang.com/a/i4wu8pHRuu" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">🧊</span><span class="tag">원정 필수</span></span>
+          <span class="nm">보냉 파우치 + 아이스팩</span>
+          <span class="hk">마운자로는 2~8℃ · 기내 휴대</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
+        <a class="shop-card" href="https://link.coupang.com/a/i4wKrz1Xga" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">⚖️</span><span class="tag">기록</span></span>
+          <span class="nm">스마트 체성분 체중계</span>
+          <span class="hk">처방 용량 정할 때 체중·체성분 근거</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
+      </div>
+      <p class="shop-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
   </section>
 
   <!-- STEP 2 -->
