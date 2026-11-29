@@ -293,6 +293,184 @@
   .shop-card .cta{margin-top:auto; padding-top:6px; font-size:11px; font-weight:800; color:var(--accent2)}
   .shop-note{margin:11px 0 0; font-size:10.5px; line-height:1.6; color:var(--dim); text-align:center}
 
+  /* ---------- 실전 동선 ---------- */
+  .route{
+    margin:14px 0 0; border-radius:18px; overflow:hidden;
+    border:1px solid rgba(255,138,61,.30);
+    background:linear-gradient(158deg, rgba(255,138,61,.11), rgba(47,211,164,.06) 55%, rgba(18,29,46,.96));
+  }
+  .route-head{display:block; width:100%; text-align:left; padding:14px 14px 12px}
+  .rh-top{display:flex; align-items:flex-start; gap:9px}
+  .rh-em{flex:0 0 auto; font-size:21px; line-height:1.15}
+  .rh-t{flex:1 1 auto; min-width:0}
+  .rh-t b{display:block; font-size:16px; font-weight:800; letter-spacing:-.3px; color:#fff}
+  .rh-t span{display:block; font-size:11.5px; color:var(--muted); margin-top:2px}
+  .rh-arrow{flex:0 0 auto; width:14px; text-align:center; color:var(--accent); font-size:12px; margin-top:4px; line-height:1}
+  .rh-strip{display:grid; grid-template-columns:repeat(6,1fr); gap:4px; margin-top:11px}
+  .rh-strip i{
+    font-style:normal; text-align:center; padding:5px 2px; border-radius:9px;
+    background:rgba(255,255,255,.05); border:1px solid var(--line);
+    font-size:9.5px; color:var(--muted); line-height:1.25; letter-spacing:-.2px;
+    min-width:0; overflow-wrap:anywhere;
+  }
+  .rh-strip i b{display:block; font-size:11px; font-weight:800; color:#ffb787; letter-spacing:0}
+  .rh-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    margin-top:10px; padding-top:9px; border-top:1px solid rgba(255,255,255,.08);
+    font-size:12px; font-weight:800; color:var(--accent);
+  }
+  .route-body{padding:2px 14px 8px; border-top:1px solid rgba(255,255,255,.08)}
+  .step{padding:13px 0; border-bottom:1px solid rgba(255,255,255,.06)}
+  .step:last-of-type{border-bottom:0; padding-bottom:4px}
+  .stp-h{display:flex; align-items:flex-start; gap:9px; margin-bottom:8px}
+  .stp-n{
+    flex:0 0 auto; width:24px; height:24px; border-radius:8px; margin-top:1px;
+    display:flex; align-items:center; justify-content:center;
+    background:rgba(255,138,61,.16); border:1px solid rgba(255,138,61,.36);
+    color:#ffb787; font-size:12px; font-weight:800;
+  }
+  .stp-tx{flex:1 1 auto; min-width:0}
+  .stp-tx b{display:block; font-size:14.5px; font-weight:800; letter-spacing:-.2px; color:#fff; line-height:1.35}
+  .stp-tx span{display:block; font-size:11px; color:var(--accent2); margin-top:2px; font-weight:700}
+  .stp-l{list-style:none; margin:0; padding:0 0 0 33px; display:flex; flex-direction:column; gap:6px}
+  .stp-l li{position:relative; font-size:12.5px; color:var(--muted); line-height:1.62; overflow-wrap:anywhere}
+  .stp-l li::before{content:''; position:absolute; left:-11px; top:9px; width:4px; height:4px; border-radius:50%; background:var(--dim)}
+  .stp-l li b{color:#e8f0fa; font-weight:800}
+  .stp-l li.tiny{font-size:11px; color:var(--dim)}
+  .route .zh{font-weight:800; color:#fff; letter-spacing:.2px; white-space:normal; word-break:normal; overflow-wrap:anywhere}
+  .addr{
+    display:inline-block; max-width:100%; white-space:normal; word-break:normal; overflow-wrap:anywhere;
+    padding:0 6px; border-radius:6px;
+    background:rgba(72,184,245,.13); border:1px solid rgba(72,184,245,.32);
+    color:#d6ecff; font-weight:800; font-size:1.02em; line-height:1.55;
+  }
+  .alert{
+    display:flex; gap:6px; margin:9px 0 0 33px; padding:8px 10px; border-radius:10px;
+    background:rgba(255,95,110,.10); border:1px solid rgba(255,95,110,.28);
+    font-size:11.5px; color:#ffb3bb; line-height:1.5;
+  }
+
+  /* ---------- 🚇 공항→런지 지하철 사진 가이드 (전용 클래스로 완전 격리) ---------- */
+  .metro-guide{
+    margin:14px 0 4px; border-radius:14px; overflow:hidden;
+    border:1px solid rgba(212,0,104,.34);
+    background:linear-gradient(160deg, rgba(130,191,37,.10), rgba(212,0,104,.13) 58%, rgba(10,17,28,.96));
+    width:100%; max-width:100%; min-width:0;
+  }
+  .mg-toggle{display:block; width:100%; max-width:100%; text-align:left; padding:13px 13px 11px; border-radius:14px}
+  .mg-top{display:flex; align-items:flex-start; gap:9px; min-width:0}
+  .mg-em{flex:0 0 auto; font-size:20px; line-height:1.2}
+  .mg-tx{flex:1 1 auto; min-width:0}
+  .mg-tx b{display:block; font-size:14.5px; font-weight:800; letter-spacing:-.2px; color:#fff; line-height:1.35; overflow-wrap:anywhere}
+  .mg-tx span{display:block; font-size:11px; color:#a8d96b; margin-top:3px; font-weight:700; line-height:1.4; overflow-wrap:anywhere}
+  .mg-arw{flex:0 0 auto; width:12px; text-align:center; color:#ff8ab8; font-size:12px; margin-top:4px; line-height:1}
+  .mg-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    margin-top:10px; padding-top:9px; border-top:1px solid rgba(255,255,255,.10);
+    font-size:12px; font-weight:800; color:#ff8ab8; letter-spacing:-.1px;
+  }
+  .mg-body{padding:2px 12px 6px; border-top:1px solid rgba(255,255,255,.10); max-width:100%; min-width:0; overflow-x:clip}
+  .mg-lead{margin:10px 0 9px; font-size:11.5px; color:var(--muted); line-height:1.6; overflow-wrap:anywhere}
+  .mg-lead b{color:#fff; font-weight:800}
+  .mg-chips{display:flex; flex-wrap:wrap; gap:5px; margin:0 0 10px}
+  .mg-chip{
+    font-size:10.5px; font-weight:800; padding:4px 9px; border-radius:999px;
+    background:rgba(255,255,255,.06); border:1px solid var(--line); color:#dce7f5;
+    letter-spacing:-.1px; line-height:1.35; white-space:nowrap;
+  }
+  .mg-chip.l2{background:#82bf25; border-color:#82bf25; color:#0b1520}
+  .mg-chip.l6{background:#d40068; border-color:#d40068; color:#fff}
+  .mg-chip.walk{background:rgba(72,184,245,.14); border-color:rgba(72,184,245,.34); color:#d6ecff}
+  .mg-step{padding:12px 0; border-bottom:1px solid rgba(255,255,255,.07); max-width:100%; min-width:0}
+  .mg-step:last-of-type{border-bottom:0; padding-bottom:6px}
+  .mg-sh{display:flex; align-items:flex-start; gap:8px; margin-bottom:8px; min-width:0}
+  .mg-n{
+    flex:0 0 auto; width:22px; height:22px; border-radius:7px; margin-top:1px;
+    display:flex; align-items:center; justify-content:center;
+    background:rgba(212,0,104,.18); border:1px solid rgba(212,0,104,.42);
+    color:#ff9fc6; font-size:11.5px; font-weight:800;
+  }
+  .mg-t{flex:1 1 auto; min-width:0}
+  .mg-t b{display:block; font-size:13.5px; font-weight:800; letter-spacing:-.2px; color:#fff; line-height:1.38; overflow-wrap:anywhere}
+  .mg-t span{display:block; font-size:10.5px; color:#9fb2cb; margin-top:3px; font-weight:700; line-height:1.4; overflow-wrap:anywhere}
+  .mg-l{margin:0; padding:0 0 0 30px; list-style:none; display:flex; flex-direction:column; gap:6px; max-width:100%; min-width:0}
+  .mg-l li{position:relative; font-size:12px; color:var(--muted); line-height:1.66; overflow-wrap:anywhere; word-break:normal; min-width:0}
+  .mg-l li::before{content:''; position:absolute; left:-10px; top:8px; width:4px; height:4px; border-radius:50%; background:#5d6f89}
+  .mg-l li b{color:#eef5fd; font-weight:800}
+  .mg-l li .zh{font-weight:800; color:#fff}
+  .mg-fig{margin:10px 0 0; border-radius:12px; overflow:hidden; background:#0a1120; border:1px solid var(--line); max-width:100%}
+  .mg-fig img{display:block; width:100%; max-width:100%; height:auto; background:#0a1120}
+  .mg-fig figcaption{padding:7px 9px 8px; font-size:10.5px; line-height:1.5; color:var(--muted); overflow-wrap:anywhere}
+  .mg-fig figcaption b{color:#fff; font-weight:800}
+  .mg-fig figcaption > b:first-child{display:block; font-size:11px; font-weight:800; margin-bottom:2px}
+  .mg-fig figcaption em{display:block; font-style:normal; font-size:9px; color:#5d6f89; margin-top:4px; line-height:1.4}
+  .mg-svgwrap{margin:9px 0 0; padding:8px 6px 4px; background:rgba(8,14,24,.5); border:1px solid var(--line); border-radius:11px; max-width:100%}
+  .mg-svgwrap svg{display:block; width:100%; max-width:420px; height:auto; margin:0 auto}
+  .mg-tip{
+    display:flex; gap:6px; margin:10px 0 0; padding:8px 10px; border-radius:10px;
+    background:rgba(255,138,61,.10); border:1px solid rgba(255,138,61,.30);
+    font-size:11px; color:#ffc79c; line-height:1.55; overflow-wrap:anywhere;
+  }
+  .mg-cred{margin:11px 0 0; padding-top:8px; border-top:1px dashed rgba(255,255,255,.10); font-size:9px; color:#54667f; line-height:1.55; overflow-wrap:anywhere}
+  /* 표지판 도해 카드 (실제 표지판 색·한자·화살표를 그대로 그린 인라인 SVG) */
+  .mg-sign{margin:11px 0 0; border-radius:12px; overflow:hidden; background:#0a1120; border:1px solid rgba(255,255,255,.14); max-width:100%; min-width:0}
+  .mg-sign svg{display:block; width:100%; max-width:100%; height:auto}
+  .mg-sign-cap{padding:8px 9px 9px; font-size:10.5px; line-height:1.55; color:var(--muted); border-top:1px solid rgba(255,255,255,.08); overflow-wrap:anywhere}
+  .mg-sign-cap > b:first-child{display:block; font-size:11px; font-weight:800; color:#fff; margin-bottom:2px}
+  .mg-sign-cap b{color:#fff; font-weight:800}
+  .mg-sign-cap em{display:block; font-style:normal; font-size:9px; color:#5d6f89; margin-top:4px; line-height:1.4}
+  /* 하차 후 도보 갈림길 */
+  .mg-walk{margin:10px 0 0; padding:10px 10px 7px; border-radius:12px; border:1px solid rgba(72,184,245,.30); background:rgba(72,184,245,.07); max-width:100%; min-width:0}
+  .mg-walk h4{margin:0 0 6px; font-size:11.5px; font-weight:800; color:#d6ecff; letter-spacing:-.1px; overflow-wrap:anywhere}
+  .mg-walk ol{margin:0; padding:0 0 0 17px; font-size:11.5px; color:var(--muted); line-height:1.65}
+  .mg-walk li{margin:3px 0; overflow-wrap:anywhere; min-width:0}
+  .mg-walk li b{color:#eef5fd; font-weight:800}
+  .mg-walk li .zh{font-weight:800; color:#fff}
+  .mg-walk .wtag{display:inline-block; margin-left:4px; padding:1px 6px; border-radius:999px; font-size:9.5px; font-weight:800; background:rgba(47,211,164,.14); border:1px solid rgba(47,211,164,.34); color:#7ff0cd; white-space:nowrap}
+  /* ---------- 동선 도식 · 장소별 지도 ---------- */
+  .mapsec{padding:12px 0 6px; border-bottom:1px solid rgba(255,255,255,.06)}
+  .mapsec h3, .spots h3{margin:0 0 3px; font-size:12.5px; font-weight:800; color:#fff; letter-spacing:-.2px}
+  .mapsec .cap, .spots .cap{margin:0 0 9px; font-size:10.5px; color:var(--dim); line-height:1.55; overflow-wrap:anywhere}
+  .svgwrap{background:rgba(8,14,24,.55); border:1px solid var(--line); border-radius:12px; padding:6px 4px 4px}
+  .svgwrap svg{display:block; width:100%; max-width:430px; height:auto; margin:0 auto}
+  .sv1{font-size:12px; font-weight:800; fill:#fff}
+  .sv2{font-size:10px; fill:#96a7be}
+  .sv8{font-size:10.5px; fill:#96a7be}
+  .sv3{font-size:10.5px; font-weight:800; fill:#ffb787}
+  .sv4{font-size:10px; font-weight:800; fill:#2fd3a4}
+  .sv5{font-size:14px; font-weight:800; fill:#fff; letter-spacing:.3px}
+  .sv6b{font-size:10px; fill:#9fb2cb; font-weight:600}
+  .sv7{font-size:10px; fill:#48b8f5; font-weight:700}
+
+  .spots{margin-top:11px; padding-top:11px; border-top:1px solid rgba(255,255,255,.06)}
+  .spot{padding:10px 0; border-bottom:1px dashed rgba(255,255,255,.07)}
+  .spot:last-of-type{border-bottom:0; padding-bottom:2px}
+  .sp-h{display:flex; align-items:center; gap:7px}
+  .sp-n{
+    flex:0 0 auto; min-width:20px; height:18px; padding:0 5px; border-radius:6px;
+    display:inline-flex; align-items:center; justify-content:center;
+    background:rgba(255,255,255,.07); border:1px solid var(--line);
+    font-size:9.5px; font-weight:800; color:#9fb2cb;
+  }
+  .sp-h b{font-size:12.5px; font-weight:800; color:#e8f0fa; line-height:1.35; min-width:0; overflow-wrap:anywhere}
+  .sp-a{margin:5px 0 0 27px}
+  .sp-a .addr{font-size:13px}
+  .sp-m{margin-top:5px; font-size:10.5px; color:var(--dim); line-height:1.6; overflow-wrap:anywhere}
+  .sp-m b{color:#cfe0f5; font-weight:800}
+  .sp-m a{color:#d6ecff; text-decoration:none; border-bottom:1px dotted rgba(72,184,245,.5)}
+  .sp-b{display:flex; flex-wrap:wrap; gap:5px; margin:7px 0 0 27px}
+  .mbtn{
+    display:inline-flex; align-items:center; justify-content:center; gap:3px;
+    height:30px; padding:0 9px; border-radius:8px;
+    font-size:10.5px; font-weight:700; letter-spacing:-.2px;
+    background:rgba(255,255,255,.05); border:1px solid var(--line);
+    color:#cfe0f5; text-decoration:none; line-height:1;
+  }
+  .mbtn.amap{border-color:rgba(72,184,245,.32); background:rgba(72,184,245,.12); color:#d6ecff}
+  .mbtn.copy{border-color:rgba(47,211,164,.32); background:rgba(47,211,164,.10); color:#c6f5e6}
+  .mbtn:active{opacity:.7}
+  .mbtn.copied{background:var(--accent2); border-color:var(--accent2); color:#0b1220}
+
   @media (min-width:620px){
     .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
     .card .zh{font-size:24px}
@@ -333,7 +511,7 @@
       <div class="shop-head">
         <span class="shop-kicker">Before You Fly</span>
         <h2 id="prepH">🎒 상하이 여행·원정 필수 준비물</h2>
-        <p>중국은 <b>데이터 · 충전 · 보냉</b>이 관건입니다. 출국 전에 이 5가지만 챙기면 현지에서 덜 헤맵니다.</p>
+        <p>중국은 <b>데이터 · 충전 · 보냉</b>이 관건입니다. 출국 전에 이 6가지는 챙기면 현지에서 덜 헤맵니다.</p>
       </div>
       <div class="shop-grid">
         <a class="shop-card" href="https://link.coupang.com/a/i4wQA45kdN" target="_blank" rel="sponsored nofollow noopener">
@@ -366,8 +544,459 @@
           <span class="hk">처방 용량 정할 때 체중·체성분 근거</span>
           <span class="cta">쿠팡에서 보기 ↗</span>
         </a>
+        <a class="shop-card" href="https://link.coupang.com/a/i4wTYkGO4W" target="_blank" rel="sponsored nofollow noopener">
+          <span class="top"><span class="ico" aria-hidden="true">🗾</span><span class="tag">일본 원정</span></span>
+          <span class="nm">일본 eSIM (데이터 무제한)</span>
+          <span class="hk">도쿄·오사카 원정 갈 때 같은 카드로</span>
+          <span class="cta">쿠팡에서 보기 ↗</span>
+        </a>
       </div>
       <p class="shop-note">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    </section>
+
+    <!-- 🚇 추천 동선 (범용 · 개인 일정 없음) -->
+    <section class="route" id="route" aria-labelledby="routeTitle">
+      <button class="route-head" id="routeToggle" aria-expanded="false" aria-controls="routeBody">
+        <span class="rh-top">
+          <span class="rh-em">🚇</span>
+          <span class="rh-t">
+            <b id="routeTitle">상하이 마운자로 원정 추천 동선</b>
+            <span>푸동공항 T2 → 런지병원·약국 → 인민광장 → 공항 복귀</span>
+          </span>
+          <span class="rh-arrow">▾</span>
+        </span>
+        <span class="rh-strip">
+          <i><b>1</b>공항 T2</i>
+          <i><b>2</b>2호선</i>
+          <i><b>3</b>世纪大道</i>
+          <i><b>4</b>6호선</i>
+          <i><b>5</b>런지병원</i>
+          <i><b>6</b>공항 복귀</i>
+        </span>
+        <span class="rh-cta" id="routeCta">▾ 동선 펼쳐 보기</span>
+      </button>
+      <div class="route-body" id="routeBody" hidden>
+        <div class="mapsec">
+          <h3>🗺️ 동선 한눈에</h3>
+          <p class="cap">푸동공항 T2 → 2호선 → 世纪大道 환승 → 6호선 → 上海儿童医学中心 → (도보) 런지약국·<b>런지병원</b> → (택시) 人民广场 第一医药 → (택시) 공항. 지하철 안에서도 열리도록 그림으로 그렸습니다.</p>
+          <div class="svgwrap">
+            <svg viewBox="0 0 320 452" role="img" aria-label="푸동공항 T2에서 2호선으로 世纪大道, 6호선으로 上海儿童医学中心, 도보로 런지약국과 런지병원, 택시로 人民广场 第一医药, 다시 택시로 푸동공항 T2로 돌아오는 동선 도식">
+              <defs>
+                <marker id="arwG" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,0 L9,5 L1,10 z" fill="#4fd06a"/></marker>
+                <marker id="arwP" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,0 L9,5 L1,10 z" fill="#c95fe0"/></marker>
+                <marker id="arwA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto"><path d="M1,0 L9,5 L1,10 z" fill="#ffb787"/></marker>
+              </defs>
+              <rect x="6" y="8" width="308" height="44" rx="11" fill="#16233a" stroke="#2b3d58"/>
+              <text class="sv1" x="18" y="33">✈️ 浦东国际机场 T2</text>
+              <text class="sv3" x="302" y="33" text-anchor="end">출발</text>
+
+              <line x1="160" y1="52" x2="160" y2="86" stroke="#4fd06a" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arwG)"/>
+              <circle cx="172" cy="72" r="3" fill="#4fd06a"/>
+              <text class="sv2" x="180" y="75">2号线 · 蟠祥路 방면</text>
+
+              <rect x="40" y="90" width="240" height="46" rx="11" fill="#16233a" stroke="#4fd06a" stroke-opacity=".55"/>
+              <text class="sv5" x="160" y="112" text-anchor="middle">世纪大道</text>
+              <text class="sv6b" x="160" y="128" text-anchor="middle">스지다다오 · 환승 (2호선 14정거장 · 약 50분)</text>
+
+              <line x1="160" y1="136" x2="160" y2="166" stroke="#c95fe0" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arwP)"/>
+              <circle cx="172" cy="154" r="3" fill="#c95fe0"/>
+              <text class="sv2" x="180" y="157">6号线 东方体育中心 방향</text>
+
+              <rect x="6" y="170" width="308" height="62" rx="11" fill="#16233a" stroke="#c95fe0" stroke-opacity=".55"/>
+              <text class="sv5" x="18" y="191">上海儿童医学中心</text>
+              <text class="sv4" x="302" y="191" text-anchor="end">3번 출구</text>
+              <text class="sv8" x="18" y="207">런지약국 동원점 东方路1621号 · 도보 450m</text>
+              <text class="sv8" x="18" y="221">런지병원 국제의료부 北园路33号 · 도보 250m</text>
+
+              <line x1="160" y1="232" x2="160" y2="262" stroke="#ffb787" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arwA)"/>
+              <circle cx="172" cy="245" r="3" fill="#ffb787"/>
+              <text class="sv2" x="180" y="245">🚕 택시 약 20분 · 13km</text>
+              <text class="sv2" x="180" y="258">또는 6→2号线 · 人民广场</text>
+
+              <rect x="6" y="266" width="308" height="82" rx="11" fill="#16233a" stroke="#ffb787" stroke-opacity=".65"/>
+              <text class="sv5" x="18" y="286">人民广场</text>
+              <text class="sv3" x="302" y="286" text-anchor="end">第一医药</text>
+              <text class="sv8" x="18" y="304">凤阳路274号 1층 · 9번 출구 도보 170m</text>
+              <text class="sv8" x="18" y="320">08:30–20:30 · ☎ 021-6312-8993</text>
+              <text class="sv8" x="18" y="336">난징동루 南京东路 쇼핑 거리와 같은 권역</text>
+
+              <line x1="160" y1="348" x2="160" y2="378" stroke="#ffb787" stroke-width="3.5" stroke-linecap="round" marker-end="url(#arwA)"/>
+              <circle cx="172" cy="361" r="3" fill="#ffb787"/>
+              <text class="sv2" x="180" y="361">🚕 택시 약 50분 · 51km</text>
+              <text class="sv2" x="180" y="374">지하철 2호선으로 약 80분</text>
+
+              <rect x="6" y="382" width="308" height="52" rx="11" fill="#16233a" stroke="#48b8f5" stroke-opacity=".8"/>
+              <text class="sv5" x="18" y="405">✈️ 浦东国际机场 T2</text>
+              <text class="sv3" x="302" y="405" text-anchor="end">귀국</text>
+              <text class="sv8" x="18" y="422">탑승 2~3시간 전 도착 · 수하물 마감은 항공사 안내 확인</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="step">
+          <div class="stp-h">
+            <div class="stp-n">1</div>
+            <div class="stp-tx"><b>공항 T2 → 2호선 → 6호선 → 런지병원</b><span>지하철만 · 약 1시간 30분 (입국심사 포함)</span></div>
+          </div>
+          <ul class="stp-l">
+            <li>T2 도착층에서 천장 표지판의 <b>地铁 Metro</b>를 따라 중앙 교통센터 → <span class="zh">2号线</span> 승강장. 옆의 <span class="zh">磁浮</span>(자기부상)는 龙阳路 방면이라 <b>타지 않습니다</b>.</li>
+            <li><span class="zh">2号线</span> 아무 열차나 타면 <b>世纪大道</b>까지 14정거장 · 약 50분(이 역이 동쪽 시종착이라 방향 고를 필요 없음).</li>
+            <li><b>世纪大道</b>에서 개찰구 밖으로 나가지 말고 <span class="zh">6号线 东方体育中心</span> 방면으로 환승 → 3정거장(<span class="zh">浦电路</span>·<span class="zh">蓝村路</span> 지나) → <b>上海儿童医学中心</b> 하차.</li>
+            <li><b>3号口</b>로 나와 北园路 쪽으로 <b>도보 250m</b> → <span class="addr">北园路33号</span> 정문 → <b>15号楼(健康管理中心) 1층</b> 접수.</li>
+            <li class="tiny">개찰구는 알리페이 <b>出行 → 上海地铁乘车码</b> QR, 안 되면 발권기에서 1회권(도착역 <span class="zh">上海儿童医学中心</span> 선택).</li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <div class="stp-h">
+            <div class="stp-n">2</div>
+            <div class="stp-tx"><b>약국 — 병원 반경 3곳</b><span>여권 구매 / 재고는 먼저 전화</span></div>
+          </div>
+          <ul class="stp-l">
+            <li><span class="zh">런지약국 동원점</span> <span class="addr">东方路1621号</span> — 3号口에서 东方路 북쪽 <b>도보 450m·6분</b> · ☎ 021-5089-7060</li>
+            <li><span class="zh">국대룡웨이</span> <span class="addr">浦建路111号</span> — 런지약국에서 <b>도보 9분</b>, 국제의료부에서는 <b>6분</b></li>
+            <li><span class="zh">국대약방 린이루점</span> <span class="addr">临沂路359号</span> — 역에서 남서쪽 <b>2.2km</b>. 걸어갈 거리가 아니라 <b>택시 10분</b> 또는 <span class="zh">6号线 临沂新村</span> 하차 + 도보 900m·13분</li>
+            <li>여권만으로 안 되면 매장 <b>온라인 처방(在线开处方)</b>으로 되는지 물어보세요. 재고·가격은 매장마다 다릅니다(약국 카드 1~3번).</li>
+          </ul>
+          <div class="alert"><span>⚠️</span><span>처방전·영수증(发票)은 꼭 받아 두세요. 휴대 반입 한도·신고 기준은 출국 전 <b>관세청 안내</b>를 다시 확인하는 게 안전합니다.</span></div>
+        </div>
+
+        <div class="step">
+          <div class="stp-h">
+            <div class="stp-n">3</div>
+            <div class="stp-tx"><b>런지 동원 국제의료부 접수</b><span>여권 → 접수 → 진료 → 수납 → 영수증</span></div>
+          </div>
+          <ul class="stp-l">
+            <li>정문 안 <b>15号楼 1층 健康管理中心</b>에서 여권을 내고 접수. 경비에게 <b>“国际医疗部, 15号楼”</b>를 보여 주면 됩니다.</li>
+            <li><span class="zh">浦建路160号</span>는 <b>일반외래 정문</b> — 국제의료부와 캠퍼스 반대쪽이라 그리로 들어가면 한 바퀴 돌아야 합니다.</li>
+            <li>진료 후 수납에서 <b>알리페이·위챗페이</b> 결제, <b>정식 영수증(发票)</b>과 영문 진단서를 요청하세요(병원 카드 3번).</li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <div class="stp-h">
+            <div class="stp-n">4</div>
+            <div class="stp-tx"><b>인민광장 · 난징동루 — 제1의약 펑양루 약방</b><span>런지에서 택시 약 20분</span></div>
+          </div>
+          <ul class="stp-l">
+            <li><span class="zh">第一医药 凤阳路店</span> <span class="addr">凤阳路274号</span> 1층 · <b>08:30–20:30</b> · ☎ 021-6312-8993 · 2호선 人民广场 <b>9번 출구 도보 170m</b></li>
+            <li>같은 <span class="zh">第一医药</span> 계열이 난징동루·인민로에도 있어, 재고가 없으면 다른 지점을 물어보면 됩니다.</li>
+            <li>이동은 <b>택시 약 20분(13km)</b> 또는 6→2호선. 난징동루 쇼핑은 같은 권역이라 같이 묶으면 편합니다.</li>
+          </ul>
+        </div>
+
+        <div class="step">
+          <div class="stp-h">
+            <div class="stp-n">5</div>
+            <div class="stp-tx"><b>공항 복귀 · 세관 대비</b><span>2호선 약 80분 / 택시 약 50분</span></div>
+          </div>
+          <ul class="stp-l">
+            <li>2호선 <span class="zh">世纪大道</span> → 푸동공항 방면 약 50분. 평일 첨두에는 <b>广兰路 종점</b> 열차가 섞이니 행선지를 확인하고, 갈아타야 하면 <b>广兰路</b>에서 같은 승강장 건너편 열차로.</li>
+            <li>시내 → 공항 <b>택시 약 50분·51km</b>. 국제선은 <b>탑승 2~3시간 전</b> 도착, 수하물 마감은 항공사 안내를 확인하세요.</li>
+            <li>약은 <b>기내 휴대</b>(2~8℃ 보냉), 아이스팩은 액체류로 볼 수 있어 <b>처방전</b>을 함께 보여 주세요.</li>
+          </ul>
+        </div>
+
+        <!-- 🚇 공항→런지 지하철 사진 가이드 (기본 닫힘) -->
+                <div class="metro-guide" id="metroGuide">
+          <button class="mg-toggle" id="mgToggle" type="button" aria-expanded="false" aria-controls="mgBody">
+            <span class="mg-top">
+              <span class="mg-em">🚇</span>
+              <span class="mg-tx">
+                <b>공항 T2 → 런지병원 지하철 상세 길찾기</b>
+                <span>현장 사진·표지판 순서대로 · 2호선 초록 → 6호선 자주</span>
+              </span>
+              <span class="mg-arw" id="mgArw">▾</span>
+            </span>
+            <span class="mg-cta" id="mgCta">▾ 사진으로 단계별 보기</span>
+          </button>
+          <div class="mg-body" id="mgBody" hidden>
+            <p class="mg-lead">푸동공항 T2에서 <b>上海儿童医学中心역</b>까지, 사진 순서대로만 따라오면 됩니다. 입국심사·수하물까지 <b>약 1시간 30분~2시간</b>.</p>
+            <div class="mg-chips">
+              <span class="mg-chip l2">🟩 2号线 14정거장 · 49분</span>
+              <span class="mg-chip l6">🟪 6号线 3정거장 · 7분</span>
+              <span class="mg-chip walk">🚶 도보 5~10분</span>
+            </div>
+
+            <div class="mg-step">
+              <div class="mg-sh">
+                <div class="mg-n">1</div>
+                <div class="mg-t"><b>T2 입국장 → 중앙 교통센터 → 지하철 站厅</b><span>도보 5~8분 · 표지판: 地铁 Metro · 轨道交通</span></div>
+              </div>
+              <ul class="mg-l">
+                <li>입국심사 통과하고 짐 찾는 곳을 지나 <b>1층 도착층</b>으로 나옵니다(위탁 0kg면 바로).</li>
+                <li>천장의 <b>남색(진남색) 긴 표지판</b>에서 초록 사각 배지 안 <b>地铁 Metro</b>를 찾으세요. 같은 표지판 줄에 <b>磁浮 Maglev</b>(자기부상)·<b>长途汽车站</b>도 같이 붙어 있으니 <b>地铁</b>만 고르면 됩니다.</li>
+                <li>지하철·자기부상 모두 <b>T1·T2 사이 중앙 교통센터</b>에 있습니다. T2에서 중앙 통로까지 약 150m(무빙워크) · 도보 5분. <b>2호선 站厅은 통로 남쪽(오른쪽)</b>, 자기부상(<span class="zh">磁浮</span>)은 반대쪽입니다. 우리는 <b>地铁 2号线</b>.</li>
+                <li>站厅 입구 개찰구(闸机)에서 알리페이 <b>出行 → 上海地铁乘车码</b> QR을 스캔해 통과. QR이 안 되면 옆 발권기에서 1회권(도착역 <span class="zh">上海儿童医学中心</span> 선택).</li>
+              </ul>
+
+              <div class="mg-sign">
+                <svg viewBox="0 0 320 112" role="img" aria-label="푸동공항 천장 표지판 도해 — 남색 패널에 초록 배지와 흰 글씨 地铁 Metro와 흰 화살표, 그 아래 흐린 磁浮 Maglev 패널">
+                  <rect width="320" height="112" fill="#0a1120"/>
+                  <rect x="6" y="8" width="234" height="48" rx="3" fill="#1b2a5e" stroke="#31437a" stroke-width="1"/>
+                  <rect x="14" y="15" width="34" height="34" rx="3" fill="#00843d"/>
+                  <text x="31" y="39" text-anchor="middle" font-size="20" font-weight="800" fill="#fff" font-family="Helvetica,Arial,sans-serif">M</text>
+                  <text x="56" y="37" font-size="19" font-weight="800" fill="#fff" font-family="Helvetica,Arial,sans-serif">地铁</text>
+                  <text x="57" y="50" font-size="9.5" font-weight="600" fill="#cfd9ee" font-family="Helvetica,Arial,sans-serif">Metro</text>
+                  <path d="M186 28 H208 V21 L224 32 L208 43 V36 H186 Z" fill="#fff"/>
+                  <rect x="6" y="64" width="164" height="40" rx="3" fill="#16213c" stroke="#26324e" stroke-width="1"/>
+                  <rect x="13" y="71" width="26" height="26" rx="3" fill="#22304c"/>
+                  <text x="26" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#7f8ca6" font-family="Helvetica,Arial,sans-serif">M</text>
+                  <text x="47" y="83" font-size="14" font-weight="700" fill="#93a2ba" font-family="Helvetica,Arial,sans-serif">磁浮</text>
+                  <text x="47" y="96" font-size="8" fill="#6d7f9b" font-family="Helvetica,Arial,sans-serif">Maglev · 龙阳路 (우리 아님)</text>
+                  <text x="178" y="82" font-size="9" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">↑ 위 地铁 표지판이</text>
+                  <text x="178" y="94" font-size="9" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">우리가 탈 길</text>
+                </svg>
+                <p class="mg-sign-cap"><b>이 표지판을 찾으세요</b>남색 패널 · 초록 사각 배지 · 흰 글씨 <b>地铁 Metro</b>가 상하이 지하철 표지판의 기본형입니다. 화살표 방향은 통로마다 다르니 <b>地铁</b> 쪽 화살표만 따라가면 됩니다. 옆의 <b>磁浮</b>는 龙阳路로 가는 다른 열차 — 타지 마세요.</p>
+              </div>
+
+              <figure class="mg-fig">
+                <img src="assets/metro/01-t2-terminal2.jpg" width="700" height="525" loading="lazy" decoding="async" alt="상하이 푸동공항 2터미널 내부 홀 — 천장 표지판을 따라 중앙 교통센터로 이동하는 출발점">
+                <figcaption><b>① 푸동공항 T2 내부</b>여기서 천장의 地铁 Metro·磁浮 표지판을 따라 중앙 교통센터로.<em>사진 Windmemories / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/10-pvg-metro-sign.jpg" width="700" height="525" loading="lazy" decoding="async" alt="푸동공항 실내 통로에 매달린 지하철 안내 표지판 — 남색 패널에 초록 배지와 地铁 Metro, 옆에 磁浮 Maglev·长途汽车站 표지">
+                <figcaption><b>② 地铁 Metro 표지판 (실물)</b>남색 패널 + 초록 배지 + 地铁 Metro. 오른쪽에 磁浮 Maglev·长途汽车站 표지가 나란히 있습니다.<em>사진 MNXANL / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/02-metro-gate.jpg" width="700" height="525" loading="lazy" decoding="async" alt="공항 안 지하철역 입구와 개찰구, 기둥의 上海地铁 빨간 로고">
+                <figcaption><b>③ 지하철역 입구·개찰구</b>기둥의 빨간 로고가 上海地铁. 이 개찰구에서 알리페이 QR로 통과합니다.<em>사진 MNXANL / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+            </div>
+
+            <div class="mg-step">
+              <div class="mg-sh">
+                <div class="mg-n">2</div>
+                <div class="mg-t"><b>2호선 탑승 → 世纪大道 (초록 열차 · 14정거장 49분)</b><span>🟩 2号线 · 蟠祥路·国家会计学院 방면</span></div>
+              </div>
+              <ul class="mg-l">
+                <li>승강장 표지는 <b>2号线 Line 2</b> + <b>연두색(초록) 띠</b>. 행선지는 <b>蟠祥路·国家会计学院</b> — 예전 <span class="zh">徐泾东</span>가 <span class="zh">国家会展中心</span>으로 바뀌고 서쪽 종점이 더 늘어난 이름입니다. 헷갈리면 "2号线"만 보세요.</li>
+                <li>이 역이 2호선 동쪽 시종착이라 <b>방향을 고를 필요가 없습니다</b> — 들어오는 2호선 아무거나 타면 世纪大道로 갑니다.</li>
+                <li>이 역 승강장은 <b>내리는 쪽 / 타는 쪽 두 개로 나뉘어</b> 있습니다. 계단 위 안내(乘车·上客)를 따라 타는 쪽으로 가세요.</li>
+                <li>14번째 역이 <b>世纪大道</b>(Century Avenue · 스지다다오). 차내 노선도·방송으로 확인. <b>약 49분</b>.</li>
+                <li><b>4량 편성은 2019-10-23 폐지</b> — 지금은 전 시간 <b>8량</b>입니다. 평일 아침 첨두에는 <b>广兰路 종점</b>(小交路) 열차가 시내 방향에 섞이지만, <b>푸동공항에서 타는 열차는 전부 蟠祥路 종점</b>이라 갈아탈 일이 없습니다.</li>
+              </ul>
+              <figure class="mg-fig">
+                <img src="assets/metro/03-line2-platform.jpg" width="700" height="525" loading="lazy" decoding="async" alt="푸동공항 浦东1号2号航站楼역 2호선 승강장, 벽면 역명판과 연두색 띠">
+                <figcaption><b>④ 2호선 승강장</b>벽면 역명판 옆 <b>연두색 띠</b>가 2호선 표시. 이 방향 열차를 탑니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/12-line2-platform-2026.jpg" width="700" height="525" loading="lazy" decoding="async" alt="2026년 2월 촬영한 浦东1号2号航站楼역 2호선 승강장, 벽면에 큰 역명 浦东1号2号航站楼과 연두색 2호선 띠">
+                <figcaption><b>⑤ 역명이 바뀌었습니다</b>2024-09-28부로 <span class="zh">浦东国际机场</span>역 → <b>浦东1号2号航站楼</b>역. 앱·옛 표지판에 <span class="zh">浦东国际机场</span>로 남아 있어도 같은 역입니다.<em>사진 Windmemories / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/04-line2-train.jpg" width="700" height="525" loading="lazy" decoding="async" alt="흰 바탕에 연두색 띠를 두른 상하이 지하철 2호선 열차">
+                <figcaption><b>⑥ 타는 열차 — 2호선</b>흰 바탕에 <b>연두색 띠</b>. 이 색 열차가 2호선입니다.<em>사진 A Chinese ID / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+            </div>
+
+            <div class="mg-step">
+              <div class="mg-sh">
+                <div class="mg-n">3</div>
+                <div class="mg-t"><b>世纪大道 환승 → 6호선 (자주색 열차)</b><span>도보 5~7분 · 🟪 6号线 东方体育中心 방면</span></div>
+              </div>
+              <ul class="mg-l">
+                <li>내리면 <b>개찰구 밖으로 나가지 말고</b> 안쪽에서 <b>6号线 Line 6</b> 표지를 따라 이동합니다.</li>
+                <li>世纪大道는 2·4·6·9호선이 만나는 큰 역 — <b>표지판 색으로 구분</b>합니다. 2호선 연두 / 4호선 진보라 / <b>6호선 자주(마젠타)</b> / 9호선 하늘색.</li>
+                <li>환승 통로에 붙은 <b>대형 안내판</b>이 핵심입니다(사진 ⑦). <b>东方体育中心 방향 = A厅(→)</b>, <b>港城路 방향 = B厅(←)</b>. 우리는 <b>东方体育中心</b> 쪽 화살표만 따라가면 됩니다.</li>
+                <li>초록 천장이 2호선 站厅입니다(사진 ⑧). 여기서 <b>6号线</b> 표지를 따라 계단·에스컬레이터로 내려가세요.</li>
+                <li>6호선 승강장에서 <b>东方体育中心</b>(Oriental Sports Center) 방면 탑승. <b>港城路 방면은 정반대</b>이니 타기 전에 행선지 표시를 꼭 확인하세요.</li>
+              </ul>
+
+              <div class="mg-sign">
+                <svg viewBox="0 0 320 132" role="img" aria-label="6호선 방향 표지판 도해 — 자주색 6号线 배지에 东方体育中心 흰 글씨와 오른쪽 화살표, 아래는 회색 港城路 행선지에 빨간 엑스 표시">
+                  <rect width="320" height="132" fill="#0a1120"/>
+                  <rect x="6" y="8" width="308" height="56" rx="3" fill="#111" stroke="#3a3a3a" stroke-width="1"/>
+                  <rect x="14" y="16" width="40" height="40" rx="3" fill="#d40068"/>
+                  <text x="34" y="44" text-anchor="middle" font-size="23" font-weight="800" fill="#fff" font-family="Helvetica,Arial,sans-serif">6</text>
+                  <text x="64" y="30" font-size="10" font-weight="700" fill="#cfd6e2" font-family="Helvetica,Arial,sans-serif">号线 Line 6</text>
+                  <text x="64" y="51" font-size="16" font-weight="800" fill="#fff" font-family="Helvetica,Arial,sans-serif">东方体育中心</text>
+                  <text x="64" y="61" font-size="7" fill="#9aa6b8" font-family="Helvetica,Arial,sans-serif">Oriental Sports Center</text>
+                  <path d="M236 31 H292 V23 L308 37 L292 51 V43 H236 Z" fill="#fff"/>
+                  <text x="6" y="76" font-size="8.5" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">이 화살표(东方体育中心) — 우리 방향</text>
+                  <rect x="6" y="82" width="308" height="42" rx="3" fill="#161616" stroke="#2a2a2a" stroke-width="1"/>
+                  <rect x="14" y="88" width="30" height="30" rx="3" fill="#3a3f4b"/>
+                  <text x="29" y="109" text-anchor="middle" font-size="17" font-weight="800" fill="#9aa3b2" font-family="Helvetica,Arial,sans-serif">6</text>
+                  <text x="52" y="101" font-size="14" font-weight="700" fill="#8b95a5" font-family="Helvetica,Arial,sans-serif">港城路</text>
+                  <text x="52" y="113" font-size="7.5" fill="#6c7684" font-family="Helvetica,Arial,sans-serif">Gangcheng Road</text>
+                  <path d="M236 94 L256 114 M256 94 L236 114" stroke="#ff5f6e" stroke-width="4" stroke-linecap="round"/>
+                  <text x="264" y="109" font-size="11" font-weight="800" fill="#ff8d97" font-family="Helvetica,Arial,sans-serif">반대</text>
+                </svg>
+                <p class="mg-sign-cap"><b>행선지 이름으로 고르세요</b>6호선 표지판은 검은 바탕에 자주색 <b>6</b> 배지입니다. <b>东方体育中心</b>이 적힌 쪽으로만 가고, <b>港城路</b>가 적힌 쪽은 반대입니다. 역 안내판에는 A厅·B厅으로도 적혀 있습니다(사진 ⑦).</p>
+              </div>
+
+              <figure class="mg-fig">
+                <img src="assets/metro/11-century-transfer-sign.jpg" width="700" height="743" loading="lazy" decoding="async" alt="世纪大道역 환승 안내판 — 위 B厅은 왼쪽 화살표로 换乘6号线 港城路方向, 아래 A厅은 오른쪽 화살표로 东方体育中心方向 换乘6号线">
+                <figcaption><b>⑦ 世纪大道 환승 안내판 (실물)</b> 노란 <b>A厅 →</b>이 <b>东方体育中心 방향 · 换乘 6号线</b>(우리 길), <b>B厅 ←</b>가 <b>港城路 방향</b>. 같은 판에 上海儿童医学中心이 A厅 줄에 있습니다.<em>사진 4084470 0.smil / Wikimedia Commons · CC BY 4.0 · 9호선 승강장에서 촬영</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/05-century-ave-concourse.jpg" width="700" height="525" loading="lazy" decoding="async" alt="世纪大道역 2호선 站厅, 초록 천장과 기둥, 천장에 2号线 표지판">
+                <figcaption><b>⑧ 世纪大道 2호선 站厅</b>초록 천장·기둥이 2호선 구역. 여기서 <b>6号线</b> 표지 화살표를 따라 이동합니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/06-line6-platform.jpg" width="700" height="525" loading="lazy" decoding="async" alt="世纪大道역 6호선 승강장과 자주색 기둥, 6호선 열차">
+                <figcaption><b>⑨ 6호선 승강장 — 자주색</b>기둥·역명판의 <b>자주색(品红) 띠</b>가 6호선 표시. 이 승강장에서 东方体育中心 방면 탑승.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+            </div>
+
+            <div class="mg-step">
+              <div class="mg-sh">
+                <div class="mg-n">4</div>
+                <div class="mg-t"><b>6호선 3정거장 → 上海儿童医学中心 하차</b><span>약 7분 · 世纪大道 → 浦电路 → 蓝村路 → 上海儿童医学中心</span></div>
+              </div>
+              <ul class="mg-l">
+                <li>정확히 <b>3정거장</b>. <span class="zh">浦电路</span>·<span class="zh">蓝村路</span>(4호선 환승역)는 그냥 지나갑니다.</li>
+                <li>방송·표시: <b>上海儿童医学中心</b> / Shanghai Children's Medical Center.</li>
+                <li>내리면 벽이 <b>주황색</b> — 주황이면 맞게 왔습니다.</li>
+              </ul>
+              <div class="mg-svgwrap">
+                <svg viewBox="0 0 320 74" role="img" aria-label="世纪大道에서 浦电路, 蓝村路를 지나 上海儿童医学中心까지 6호선 3정거장">
+                  <line x1="30" y1="34" x2="288" y2="34" stroke="#d40068" stroke-width="7" stroke-linecap="round"/>
+                  <circle cx="30" cy="34" r="7" fill="#0b1220" stroke="#d40068" stroke-width="5"/>
+                  <circle cx="116" cy="34" r="4.5" fill="#d40068"/>
+                  <circle cx="202" cy="34" r="4.5" fill="#d40068"/>
+                  <circle cx="288" cy="34" r="7" fill="#0b1220" stroke="#d40068" stroke-width="5"/>
+                  <text x="2" y="17" font-size="10" font-weight="700" fill="#e9f1fb">世纪大道</text>
+                  <text x="116" y="17" text-anchor="middle" font-size="9.5" fill="#9fb2cb">浦电路</text>
+                  <text x="202" y="17" text-anchor="middle" font-size="9.5" fill="#9fb2cb">蓝村路</text>
+                  <text x="318" y="17" text-anchor="end" font-size="10" font-weight="700" fill="#ff9fc6">儿童医学中心</text>
+                  <text x="2" y="56" font-size="8.5" fill="#7d90aa">환승</text>
+                  <text x="202" y="56" text-anchor="middle" font-size="8.5" fill="#7d90aa">2정거장</text>
+                  <text x="318" y="56" text-anchor="end" font-size="8.5" fill="#2fd3a4">여기서 하차</text>
+                </svg>
+              </div>
+              <figure class="mg-fig">
+                <img src="assets/metro/13-line6-platform-2025.jpg" width="700" height="525" loading="lazy" decoding="async" alt="世纪大道역 6호선 승강장 (2025년 촬영) — 역명판 위 행선 표시와 문 옆 자주색 띠, 천장에 노란 화살표 안내판">
+                <figcaption><b>⑩ 6호선 승강장에서 한 번 더 확인</b>역명판 윗줄에 행선지(<b>体育中心</b>)가 보이면 우리 방향. 문 옆 <b>자주색 띠</b>가 6호선 열차입니다. 천장 검은 안내판의 노란 화살표를 따라 타세요.<em>사진 4084470 0.smil / Wikimedia Commons · CC BY 4.0 · 东方体育中心 행 승강장</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/07-scmc-platform.jpg" width="700" height="525" loading="lazy" decoding="async" alt="上海儿童医学中心역 6호선 승강장, 주황색 벽과 역명판">
+                <figcaption><b>⑪ 上海儿童医学中心 승강장</b>주황색 벽 + 역명판. 이 역에서 내리면 됩니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+            </div>
+
+            <div class="mg-step">
+              <div class="mg-sh">
+                <div class="mg-n">5</div>
+                <div class="mg-t"><b>3번 출구 → 런지약국 → 런지 국제의료부</b><span>도보 5~10분 · 3号口 (东方路)</span></div>
+              </div>
+              <ul class="mg-l">
+                <li>개찰구 나와 <b>3号口(3번 출구)</b>. 노란 번호판과 <b>出口 Exit</b> 표지를 따라 지상으로. 1번 출구도 같은 블록이지만 3번 출구 표지에 <b>上海儿童医学中心·北园路</b>가 함께 붙어 있습니다.</li>
+                <li>출구 지붕에 <b>6号线 上海儿童医学中心站 3号口</b> 표지(사진 ⑫). 나오면 동쪽 큰길이 <span class="zh">东方路</span>, 출구 바로 북쪽이 <span class="zh">北园路</span>입니다.</li>
+                <li>출구 앞은 보도블록 광장 — 자전거·전동스쿠터가 빠르게 지나갑니다. 한 번 멈춰 서서 지도를 확인하세요.</li>
+              </ul>
+              <figure class="mg-fig">
+                <img src="assets/metro/08-exit3-scmc.jpg" width="700" height="525" loading="lazy" decoding="async" alt="上海儿童医学中心역 3번 출구(3号口) 지붕 표지판과 계단 입구">
+                <figcaption><b>⑫ 3번 출구 (3号口)</b>지붕에 <b>6号线 · 上海儿童医学中心站 · 3号口</b>. 여기서 나오면 东方路·北园路입니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+              <figure class="mg-fig">
+                <img src="assets/metro/09-exit1-scmc.jpg" width="700" height="525" loading="lazy" decoding="async" alt="上海儿童医学中心역 1번 출구(1号口) 외관">
+                <figcaption><b>⑬ 1번 출구 (1号口)</b>같은 东方路·北园路 쪽, 3번이 붐비면 대안으로 쓰세요.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+              </figure>
+
+              <div class="mg-walk">
+                <h4>🚶 출구에서 갈림길 — 약국과 병원은 반대쪽입니다</h4>
+                <svg viewBox="0 0 320 250" role="img" aria-label="약도: 위가 북쪽. 역 3번출구에서 东方路를 따라 북쪽 450m에 런지약국 东方路1621호, 北园路를 따라 서쪽 250m에 北园路33호 정문과 15호楼 건물">
+                  <rect x="0" y="38" width="320" height="13" fill="#1c2740"/>
+                  <rect x="0" y="158" width="320" height="13" fill="#1c2740"/>
+                  <rect x="212" y="0" width="14" height="250" fill="#1c2740"/>
+                  <text x="5" y="33" font-size="10" font-weight="700" fill="#9fb2cb" font-family="Helvetica,Arial,sans-serif">浦建路</text>
+                  <text x="219" y="32" text-anchor="middle" font-size="10" font-weight="700" fill="#9fb2cb" font-family="Helvetica,Arial,sans-serif">东方路</text>
+                  <text x="5" y="168" font-size="10" font-weight="700" fill="#7d90aa" font-family="Helvetica,Arial,sans-serif">北园路</text>
+                  <rect x="34" y="58" width="172" height="96" rx="3" fill="#132033" stroke="#2b3d58" stroke-dasharray="4 3"/>
+                  <text x="42" y="76" font-size="10" font-weight="700" fill="#cfe0f5" font-family="Helvetica,Arial,sans-serif">仁济医院东院 (동원)</text>
+                  <rect x="126" y="84" width="66" height="42" rx="3" fill="#1d3350" stroke="#48b8f5"/>
+                  <text x="159" y="102" text-anchor="middle" font-size="11" font-weight="800" fill="#fff" font-family="Helvetica,Arial,sans-serif">15号楼</text>
+                  <text x="159" y="116" text-anchor="middle" font-size="7.5" fill="#d6ecff" font-family="Helvetica,Arial,sans-serif">健康管理中心 1층</text>
+                  <rect x="143" y="152" width="16" height="8" fill="#0a1120"/>
+                  <text x="100" y="150" text-anchor="end" font-size="8" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">北园路33号 정문</text>
+                  <circle cx="219" cy="196" r="8" fill="#0b1220" stroke="#d40068" stroke-width="3"/>
+                  <text x="233" y="200" font-size="10" font-weight="800" fill="#ff9fc6" font-family="Helvetica,Arial,sans-serif">3号口</text>
+                  <text x="206" y="222" text-anchor="end" font-size="8" fill="#9fb2cb" font-family="Helvetica,Arial,sans-serif">上海儿童医学中心역 (6号线)</text>
+                  <rect x="258" y="94" width="56" height="34" rx="4" fill="#0f2a24" stroke="#2fd3a4"/>
+                  <text x="286" y="110" text-anchor="middle" font-size="10" font-weight="800" fill="#c6f5e6" font-family="Helvetica,Arial,sans-serif">런지약국</text>
+                  <text x="286" y="121" text-anchor="middle" font-size="7" fill="#8fe0c4" font-family="Helvetica,Arial,sans-serif">东方路1621号</text>
+                  <path d="M219 188 V106 H254" fill="none" stroke="#7ff0cd" stroke-width="2" stroke-dasharray="4 3"/>
+                  <path d="M254 106 L247 102 L247 110 Z" fill="#7ff0cd"/>
+                  <text x="228" y="140" font-size="7.5" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">450m · 6분</text>
+                  <path d="M211 165 H151 V128" fill="none" stroke="#7ff0cd" stroke-width="2" stroke-dasharray="4 3"/>
+                  <path d="M151 128 L147 135 L155 135 Z" fill="#7ff0cd"/>
+                  <text x="90" y="184" font-size="7.5" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">250m · 4분</text>
+                  <path d="M22 240 V222 M17 229 L22 221 L27 229" fill="none" stroke="#9fb2cb" stroke-width="1.6"/>
+                  <text x="30" y="239" font-size="9" font-weight="700" fill="#9fb2cb" font-family="Helvetica,Arial,sans-serif">N</text>
+                  <text x="48" y="239" font-size="7.5" fill="#6c7f99" font-family="Helvetica,Arial,sans-serif">점선 = 도보 동선 · 위가 북쪽</text>
+                </svg>
+                <ol>
+                  <li><b>런지약국 동원점</b> <span class="zh">东方路1621号</span> — 3号口에서 <b>东方路를 따라 북쪽</b>(浦建路 방향)으로 <b>약 450m · 도보 6분</b>. 길 동편, 仁济医院 담장 맞은편. <span class="wtag">☎ 021-5089-7060</span></li>
+                  <li><b>런지병원 동원 국제의료부</b> <span class="zh">北园路33号</span> — 반대로 <b>北园路를 따라 서쪽</b>으로 <b>약 250m · 도보 4분</b>. 담장을 따라가면 <b>北园路33号 정문</b>.</li>
+                  <li>정문 안으로 들어가 <b>15号楼(健康管理中心) 1층</b>. 경비에게 <b>"国际医疗部, 15号楼"</b>를 보여 주세요. 1층 접수(特约门诊)에서 여권을 내면 끝.</li>
+                  <li><b>주의</b> — <span class="zh">浦建路160号</span>는 일반외래 정문입니다. 국제의료부와 캠퍼스 반대쪽이니 그리로 들어가면 한 바퀴 돌아야 합니다.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="mg-tip"><span>💡</span><span>지하철역·열차 안에서는 <b>上海儿童医学中心</b>만 기억하면 됩니다. 世纪大道에서 6号线 표지가 안 보이면 역무원에게 <b>"6号线 东方体育中心"</b>을 보여 주세요.</span></div>
+            <p class="mg-cred">사진 출처: Wikimedia Commons (CC BY-SA 4.0 · CC BY 4.0) — 촬영자 Windmemories · MNXANL · Kmchang28 · A Chinese ID · 4084470 0.smil. 각 사진 아래에 촬영자·라이선스를 표기했습니다. 표지판·열차 도색은 촬영 시점 기준이며 현장에서 바뀔 수 있습니다. 이 페이지의 표지판 카드와 약도는 실제 표지판 색·한자·화살표를 보고 그린 <b>도해(SVG)</b>이며 사진이 아닙니다.</p>
+          </div>
+        </div>
+
+        <div class="spots">
+          <h3>📍 지도로 바로 열기</h3>
+          <p class="cap">중국에서는 구글 지도가 막혀 있어 <b>고덕 지도(Amap)</b>를 씁니다. Apple 지도는 해외에서 대략 위치 확인용입니다.</p>
+          <div class="spot">
+            <div class="sp-h"><span class="sp-n">1</span><b>런지병원 동원 국제의료부</b></div>
+            <div class="sp-a"><span class="addr">北园路33号 15号楼 1층</span></div>
+            <div class="sp-m"><span class="zh">仁济医院东院 国际医疗部</span><br>6호선 上海儿童医学中心 3号口 도보 250m</div>
+            <div class="sp-b">
+              <a class="mbtn amap" href="https://uri.amap.com/search?keyword=%E4%BB%81%E6%B5%8E%E5%8C%BB%E9%99%A2%E4%B8%9C%E9%99%A2%20%E5%9B%BD%E9%99%85%E5%8C%BB%E7%96%97%E9%83%A8%20%E5%8C%97%E5%9B%AD%E8%B7%AF33%E5%8F%B7&callnative=1&src=shanghai-talk" target="_blank" rel="noopener">🧭 고덕 지도</a>
+              <a class="mbtn" href="https://maps.apple.com/?q=%E4%BB%81%E6%B5%8E%E5%8C%BB%E9%99%A2%E4%B8%9C%E9%99%A2%20%E5%9B%BD%E9%99%85%E5%8C%BB%E7%96%97%E9%83%A8%20%E5%8C%97%E5%9B%AD%E8%B7%AF33%E5%8F%B7" target="_blank" rel="noopener">🗺 Apple 지도</a>
+              <button class="mbtn copy" type="button" data-copy="仁济医院东院 国际医疗部 北园路33号">📋 주소 복사</button>
+            </div>
+          </div>
+          <div class="spot">
+            <div class="sp-h"><span class="sp-n">2</span><b>런지약국 동원점</b></div>
+            <div class="sp-a"><span class="addr">东方路1621号</span></div>
+            <div class="sp-m"><span class="zh">仁济药房 东方路店</span><br>3号口 도보 450m · 6분 · ☎ 021-5089-7060</div>
+            <div class="sp-b">
+              <a class="mbtn amap" href="https://uri.amap.com/search?keyword=%E4%BB%81%E6%B5%8E%E8%8D%AF%E6%88%BF%20%E4%B8%9C%E6%96%B9%E8%B7%AF%E5%BA%97%20%E4%B8%9C%E6%96%B9%E8%B7%AF1621%E5%8F%B7&callnative=1&src=shanghai-talk" target="_blank" rel="noopener">🧭 고덕 지도</a>
+              <a class="mbtn" href="https://maps.apple.com/?q=%E4%BB%81%E6%B5%8E%E8%8D%AF%E6%88%BF%20%E4%B8%9C%E6%96%B9%E8%B7%AF%E5%BA%97%20%E4%B8%9C%E6%96%B9%E8%B7%AF1621%E5%8F%B7" target="_blank" rel="noopener">🗺 Apple 지도</a>
+              <button class="mbtn copy" type="button" data-copy="仁济药房 东方路店 东方路1621号">📋 주소 복사</button>
+            </div>
+          </div>
+          <div class="spot">
+            <div class="sp-h"><span class="sp-n">3</span><b>국대약방 린이루점</b></div>
+            <div class="sp-a"><span class="addr">临沂路359号</span></div>
+            <div class="sp-m"><span class="zh">国大药房 临沂路店</span><br>6호선 临沂新村 하차 도보 900m · 13분 / 병원에서 택시 2km</div>
+            <div class="sp-b">
+              <a class="mbtn amap" href="https://uri.amap.com/search?keyword=%E5%9B%BD%E5%A4%A7%E8%8D%AF%E6%88%BF%20%E4%B8%B4%E6%B2%82%E8%B7%AF%E5%BA%97%20%E4%B8%B4%E6%B2%82%E8%B7%AF359%E5%8F%B7&callnative=1&src=shanghai-talk" target="_blank" rel="noopener">🧭 고덕 지도</a>
+              <a class="mbtn" href="https://maps.apple.com/?q=%E5%9B%BD%E5%A4%A7%E8%8D%AF%E6%88%BF%20%E4%B8%B4%E6%B2%82%E8%B7%AF%E5%BA%97%20%E4%B8%B4%E6%B2%82%E8%B7%AF359%E5%8F%B7" target="_blank" rel="noopener">🗺 Apple 지도</a>
+              <button class="mbtn copy" type="button" data-copy="国大药房 临沂路店 临沂路359号">📋 주소 복사</button>
+            </div>
+          </div>
+          <div class="spot">
+            <div class="sp-h"><span class="sp-n">4</span><b>제1의약 펑양루 약방</b></div>
+            <div class="sp-a"><span class="addr">凤阳路274号 1층</span></div>
+            <div class="sp-m"><span class="zh">第一医药 凤阳路店</span><br>2호선 人民广场 9번 출구 도보 170m · 08:30–20:30</div>
+            <div class="sp-b">
+              <a class="mbtn amap" href="https://uri.amap.com/search?keyword=%E7%AC%AC%E4%B8%80%E5%8C%BB%E8%8D%AF%20%E5%87%A4%E9%98%B3%E8%B7%AF%E5%BA%97%20%E5%87%A4%E9%98%B3%E8%B7%AF274%E5%8F%B7&callnative=1&src=shanghai-talk" target="_blank" rel="noopener">🧭 고덕 지도</a>
+              <a class="mbtn" href="https://maps.apple.com/?q=%E7%AC%AC%E4%B8%80%E5%8C%BB%E8%8D%AF%20%E5%87%A4%E9%98%B3%E8%B7%AF%E5%BA%97%20%E5%87%A4%E9%98%B3%E8%B7%AF274%E5%8F%B7" target="_blank" rel="noopener">🗺 Apple 지도</a>
+              <button class="mbtn copy" type="button" data-copy="第一医药 凤阳路店 凤阳路274号">📋 주소 복사</button>
+            </div>
+          </div>
+          <div class="spot">
+            <div class="sp-h"><span class="sp-n">5</span><b>인민광장 · 난징동루</b></div>
+            <div class="sp-a"><span class="addr">南京东路 一带</span></div>
+            <div class="sp-m"><span class="zh">人民广场 · 南京东路</span><br>2호선 人民广场 하차 · 도보 쇼핑 거리</div>
+            <div class="sp-b">
+              <a class="mbtn amap" href="https://uri.amap.com/search?keyword=%E4%BA%BA%E6%B0%91%E5%B9%BF%E5%9C%BA%20%C2%B7%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF&callnative=1&src=shanghai-talk" target="_blank" rel="noopener">🧭 고덕 지도</a>
+              <a class="mbtn" href="https://maps.apple.com/?q=%E4%BA%BA%E6%B0%91%E5%B9%BF%E5%9C%BA%20%C2%B7%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF%20%E5%8D%97%E4%BA%AC%E4%B8%9C%E8%B7%AF" target="_blank" rel="noopener">🗺 Apple 지도</a>
+              <button class="mbtn copy" type="button" data-copy="人民广场 · 南京东路 南京东路">📋 주소 복사</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="route-foot">참고용 범용 동선입니다(개인 항공편·예약 시각 없음). 병원·약국 운영시간과 재고는 방문 당일 달라질 수 있으니, 출국 전에 한 번 더 확인하세요.</p>
+      </div>
     </section>
   </section>
 
@@ -994,6 +1623,38 @@ renderPlaces();
 show(1);
 
 /* offline */
+/* ============ 추천 동선 · 지하철 가이드 토글 · 주소 복사 ============ */
+const routeToggle = $('routeToggle'), routeBody = $('routeBody'), routeCta = $('routeCta');
+if(routeToggle && routeBody){
+  routeToggle.addEventListener('click', ()=>{
+    const open = routeBody.hidden;
+    routeBody.hidden = !open;
+    routeToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    const arw = routeToggle.querySelector('.rh-arrow');
+    if(arw) arw.textContent = open ? '▴' : '▾';
+    if(routeCta) routeCta.textContent = open ? '▴ 동선 접기' : '▾ 동선 펼쳐 보기';
+  });
+}
+const mgToggle = $('mgToggle'), mgBody = $('mgBody'), mgCta = $('mgCta'), mgArw = $('mgArw');
+if(mgToggle && mgBody){
+  mgToggle.addEventListener('click', ()=>{
+    const open = mgBody.hidden;
+    mgBody.hidden = !open;
+    mgToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(mgArw) mgArw.textContent = open ? '▴' : '▾';
+    if(mgCta) mgCta.textContent = open ? '▴ 사진 가이드 접기' : '▾ 사진으로 단계별 보기';
+  });
+}
+document.addEventListener('click', (e)=>{
+  const b = e.target.closest && e.target.closest('[data-copy]');
+  if(!b) return;
+  const text = b.getAttribute('data-copy');
+  const done = ()=>{ const t=b.textContent; b.textContent='✓ 복사됨'; b.classList.add('copied'); toast('주소를 복사했어요 — 디디·알리페이에 붙여넣으세요'); setTimeout(()=>{ b.textContent=t; b.classList.remove('copied'); }, 1600); };
+  if(navigator.clipboard && navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(done).catch(()=>{ toast(text); });
+  } else { toast(text); }
+});
+
 if('serviceWorker' in navigator){
   window.addEventListener('load', ()=>{ navigator.serviceWorker.register('sw.js').catch(()=>{}); });
 }
