@@ -11,7 +11,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
 <meta name="apple-mobile-web-app-title" content="상하이톡" />
 <meta property="og:title" content="상하이 톡 (상하이 소통카드)" />
-<meta property="og:description" content="병원·약국·택시·공항·식당에서 바로 보여주는 중국어 카드 212장" />
+<meta property="og:description" content="병원·약국·택시·공항·식당·통신사에서 바로 보여주는 중국어 카드 220장" />
 <meta property="og:type" content="website" />
 <link rel="manifest" href="manifest.json" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1220'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23ff8a3d' font-family='sans-serif'%3E%E8%AF%B4%3C/text%3E%3C/svg%3E" />
@@ -1296,6 +1296,22 @@ const PLACES = [
       C('请给我小票。','qǐng gěi wǒ xiǎopiào','영수증 주세요.'),
       C('请问洗手间在哪里？','qǐngwèn xǐshǒujiān zài nǎlǐ','화장실이 어디예요?'),
       C('请问垃圾桶在哪里？','qǐngwèn lājītǒng zài nǎlǐ','쓰레기통이 어디예요?'),
+    ]},
+  ]
+},
+{
+  id:'telecom', em:'📱', name:'통신사 · 유심', note:'차이나모바일 · 차이나유니콤 개통',
+  scenes:[
+    { name:'개통 요청 · 여권', sub:'营业厅 · 여권으로 실물 유심', cards:[
+      C('请问这里可以用外国人护照办实体SIM卡吗？','qǐngwèn zhèlǐ kěyǐ yòng wàiguórén hùzhào bàn shítǐ SIM kǎ ma','여기서 외국인 여권으로 실물 유심을 개통할 수 있나요?'),
+      C('您好，我是韩国人，想用护照办一张实体SIM卡。我经常来上海旅游和出差，需要用支付宝、打车和点外卖，回国后也想长期保留这个号码。','nín hǎo, wǒ shì hánguórén, xiǎng yòng hùzhào bàn yì zhāng shítǐ SIM kǎ. wǒ jīngcháng lái Shànghǎi lǚyóu hé chūchāi, xūyào yòng Zhīfùbǎo, dǎchē hé diǎn wàimài, huíguó hòu yě xiǎng chángqī bǎoliú zhège hàomǎ','한국인이고 여권으로 실물 유심을 개통하고 싶습니다. 상하이에 여행·출장을 자주 와서 알리페이·택시·배달앱을 쓰려고 하고, 귀국 후에도 번호를 오래 유지하고 싶습니다.','您办卡主要用来做什么？'),
+      C('我的住宿地址在酒店预订单上，给您看一下。','wǒ de zhùsù dìzhǐ zài jiǔdiàn yùdìngdān shàng, gěi nín kàn yíxià','숙소 주소는 호텔 예약 확인서에 있습니다. (예약 확인서를 보여주세요)','请提供在中国的住址。'),
+    ]},
+    { name:'요금제 · 약정 · 로밍', sub:'무약정 → 최저 유지 요금제 · 국제 로밍', cards:[
+      C('请帮我办没有合约期的套餐。下个月我可以在APP里改成最低的保号套餐（比如8元套餐）吗？','qǐng bāng wǒ bàn méiyǒu héyuēqī de tàocān. xià ge yuè wǒ kěyǐ zài APP lǐ gǎichéng zuìdī de bǎohào tàocān (bǐrú bā yuán tàocān) ma','약정 없는 요금제로 해주세요. 다음 달에 앱에서 최저가 유지(보전) 요금제로 바꿀 수 있나요? (예: 8위안)','您要办哪种套餐？'),
+      C('请帮我开通国际漫游功能，我在韩国只收短信，不用流量。','qǐng bāng wǒ kāitōng guójì mànyóu gōngnéng, wǒ zài hánguó zhǐ shōu duǎnxìn, bú yòng liúliàng','한국에서도 문자를 받을 수 있게 국제 로밍을 켜주세요. 한국에서는 데이터는 안 쓰고 문자만 받을 겁니다.'),
+      C('开通国际漫游需要预存多少话费？在韩国接收短信是免费的吗？','kāitōng guójì mànyóu xūyào yùcún duōshǎo huàfèi? zài hánguó jiēshōu duǎnxìn shì miǎnfèi de ma','국제 로밍을 켜려면 얼마를 미리 충전(예치)해야 하나요? 한국에서 문자 수신은 무료인가요?'),
+      C('现在可以把卡插到这台手机里测试一下收短信吗？','xiànzài kěyǐ bǎ kǎ chā dào zhè tái shǒujī lǐ cèshì yíxià shōu duǎnxìn ma','지금 이 휴대폰에 유심을 꽂아서 문자 수신 테스트를 해봐도 될까요?'),
     ]},
   ]
 },
