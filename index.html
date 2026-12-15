@@ -471,6 +471,101 @@
   .mbtn:active{opacity:.7}
   .mbtn.copied{background:var(--accent2); border-color:var(--accent2); color:#0b1220}
 
+  /* ---------- 📍 12/16 동선 (날짜별 실전 가이드 · 독립 카드) ---------- */
+  .d16{
+    margin:16px 0 0; border-radius:20px; overflow:hidden;
+    border:1px solid rgba(87,182,255,.46);
+    background:linear-gradient(158deg, rgba(87,182,255,.17), rgba(122,110,255,.11) 54%, rgba(11,18,32,.97));
+    box-shadow:0 10px 26px -20px rgba(87,182,255,.75);
+    width:100%; max-width:100%; min-width:0;
+  }
+  .d16-head{display:block; width:100%; max-width:100%; text-align:left; padding:15px 14px 12px; border-radius:20px}
+  .d16-top{display:flex; align-items:center; gap:10px; min-width:0}
+  .d16-date{
+    flex:0 0 auto; display:flex; flex-direction:column; align-items:center; justify-content:center;
+    width:54px; padding:8px 0 7px; border-radius:13px; line-height:1;
+    background:linear-gradient(160deg,#6cc4ff,#8f86ff 78%); color:#07121f;
+  }
+  .d16-date b{font-size:18px; font-weight:900; letter-spacing:-.6px}
+  .d16-date span{font-size:8.5px; font-weight:900; margin-top:4px; letter-spacing:.6px; opacity:.82}
+  .d16-tx{flex:1 1 auto; min-width:0}
+  .d16-tx b{display:block; font-size:17px; font-weight:900; letter-spacing:-.4px; color:#fff; line-height:1.3; overflow-wrap:anywhere}
+  .d16-tx span{display:block; font-size:11.5px; color:#a9c6e6; margin-top:3px; line-height:1.45; font-weight:600; overflow-wrap:anywhere}
+  .d16-arw{flex:0 0 auto; color:#7cc8ff; font-size:13px; line-height:1}
+  .d16-chips{display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; margin-top:11px}
+  .d16-chips i{
+    font-style:normal; text-align:center; padding:5px 2px; border-radius:9px;
+    background:rgba(255,255,255,.055); border:1px solid rgba(255,255,255,.09);
+    font-size:9.5px; color:#a9c6e6; line-height:1.25; letter-spacing:-.2px;
+    min-width:0; overflow-wrap:anywhere;
+  }
+  .d16-chips i b{display:block; font-size:11px; font-weight:900; color:#7cc8ff}
+  .d16-cta{
+    display:flex; align-items:center; justify-content:center; gap:6px;
+    margin-top:11px; padding-top:10px; border-top:1px solid rgba(255,255,255,.10);
+    font-size:12.5px; font-weight:800; color:#7cc8ff; letter-spacing:-.1px;
+  }
+  .d16-body{padding:2px 13px 10px; border-top:1px solid rgba(255,255,255,.10); max-width:100%; min-width:0; overflow-x:clip}
+  .d16-lead{margin:11px 0 4px; font-size:11.5px; color:var(--muted); line-height:1.65; overflow-wrap:anywhere}
+  .d16-lead b{color:#fff; font-weight:800}
+  .d16-step{padding:13px 0; border-bottom:1px solid rgba(255,255,255,.07); max-width:100%; min-width:0}
+  .d16-step:last-of-type{border-bottom:0; padding-bottom:6px}
+  .d16-sh{display:flex; align-items:flex-start; gap:8px; margin-bottom:8px; min-width:0}
+  .d16-n{
+    flex:0 0 auto; width:23px; height:23px; border-radius:8px; margin-top:1px;
+    display:flex; align-items:center; justify-content:center;
+    background:rgba(87,182,255,.20); border:1px solid rgba(87,182,255,.48);
+    color:#a8dbff; font-size:11.5px; font-weight:900;
+  }
+  .d16-t{flex:1 1 auto; min-width:0}
+  .d16-t b{display:block; font-size:13.5px; font-weight:800; letter-spacing:-.2px; color:#fff; line-height:1.38; overflow-wrap:anywhere}
+  .d16-t span{display:block; font-size:10.5px; color:#9fb2cb; margin-top:3px; font-weight:700; line-height:1.4; overflow-wrap:anywhere}
+  .d16-tags{display:flex; flex-wrap:wrap; gap:5px; margin:0 0 9px; padding-left:31px}
+  .d16-tag{
+    font-size:9.5px; font-weight:800; padding:3px 8px; border-radius:999px; line-height:1.35;
+    background:rgba(255,255,255,.06); border:1px solid var(--line); color:#dce7f5;
+    letter-spacing:-.1px; white-space:nowrap;
+  }
+  .d16-tag.l2{background:#82bf25; border-color:#82bf25; color:#0b1520}
+  .d16-tag.l4{background:#7c2e8c; border-color:#7c2e8c; color:#fff}
+  .d16-tag.l6{background:#d40068; border-color:#d40068; color:#fff}
+  .d16-tag.mg{background:#3a2a6b; border-color:#8f86ff; color:#d9d2ff}
+  .d16-tag.ex{background:rgba(72,184,245,.16); border-color:rgba(72,184,245,.38); color:#d6ecff}
+  .d16-tag.won{background:rgba(255,208,92,.14); border-color:rgba(255,208,92,.38); color:#ffdf9b}
+  .d16-l{margin:0; padding:0 0 0 31px; list-style:none; display:flex; flex-direction:column; gap:6px; max-width:100%; min-width:0}
+  .d16-l li{position:relative; font-size:12px; color:var(--muted); line-height:1.66; overflow-wrap:anywhere; word-break:normal; min-width:0}
+  .d16-l li::before{content:''; position:absolute; left:-10px; top:8px; width:4px; height:4px; border-radius:50%; background:#4b6b8f}
+  .d16-l li b{color:#eef5fd; font-weight:800}
+  .d16-l li .zh{font-weight:800; color:#fff}
+  .d16-fig{margin:10px 0 0; border-radius:12px; overflow:hidden; background:#0a1120; border:1px solid var(--line); max-width:100%}
+  .d16-fig img{display:block; width:100%; max-width:100%; height:auto; background:#0a1120}
+  .d16-fig figcaption{padding:7px 9px 8px; font-size:10.5px; line-height:1.5; color:var(--muted); overflow-wrap:anywhere}
+  .d16-fig figcaption > b:first-child{display:block; font-size:11px; font-weight:800; color:#fff; margin-bottom:2px}
+  .d16-fig figcaption b{color:#fff; font-weight:800}
+  .d16-fig figcaption em{display:block; font-style:normal; font-size:9px; color:#5d6f89; margin-top:4px; line-height:1.4}
+  .d16-map{margin:10px 0 0; padding:8px 6px 4px; background:rgba(8,14,24,.55); border:1px solid var(--line); border-radius:12px; max-width:100%}
+  .d16-map svg{display:block; width:100%; max-width:420px; height:auto; margin:0 auto}
+  .d16-note{
+    display:flex; gap:6px; margin:10px 0 0; padding:8px 10px; border-radius:10px;
+    background:rgba(87,182,255,.09); border:1px solid rgba(87,182,255,.30);
+    font-size:11px; color:#bfe0ff; line-height:1.55; overflow-wrap:anywhere;
+  }
+  .d16-addr{
+    display:inline-block; max-width:100%; white-space:normal; overflow-wrap:anywhere;
+    padding:0 6px; border-radius:6px; background:rgba(72,184,245,.13);
+    border:1px solid rgba(72,184,245,.32); color:#d6ecff; font-weight:800;
+  }
+  .d16-cred{margin:12px 0 0; padding-top:9px; border-top:1px dashed rgba(255,255,255,.10); font-size:9px; color:#54667f; line-height:1.6; overflow-wrap:anywhere}
+  @media (max-width:360px){
+    .d16-date{width:48px}
+    .d16-date b{font-size:16px}
+    .d16-tx b{font-size:15.5px}
+    .d16-tx span{font-size:11px}
+    .d16-tags{padding-left:0}
+    .d16-l{padding-left:27px}
+    .d16-n{width:21px; height:21px; font-size:11px}
+  }
+
   @media (min-width:620px){
     .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
     .card .zh{font-size:24px}
@@ -996,6 +1091,268 @@
         </div>
 
         <p class="route-foot">참고용 범용 동선입니다(개인 항공편·예약 시각 없음). 병원·약국 운영시간과 재고는 방문 당일 달라질 수 있으니, 출국 전에 한 번 더 확인하세요.</p>
+      </div>
+    </section>
+
+    <!-- 📍 12/16 동선 (당일 8단계 · 사진·표지판 가이드) -->
+    <section class="d16" id="d16" aria-labelledby="d16Title">
+      <button class="d16-head" id="d16Toggle" type="button" aria-expanded="false" aria-controls="d16Body">
+        <span class="d16-top">
+          <span class="d16-date"><b>12/16</b><span>WED</span></span>
+          <span class="d16-tx">
+            <b id="d16Title">📍 12/16 동선</b>
+            <span>푸동 T2 도착 → 춘추 카운터 → 자기부상 → 2호선 → 펑양루 → 차이나모바일 → 런지병원 → 공항</span>
+          </span>
+          <span class="d16-arw" id="d16Arw">▾</span>
+        </span>
+        <span class="d16-chips">
+          <i><b>1</b>도착 2F</i><i><b>2</b>춘추 카운터</i><i><b>3</b>자기부상</i><i><b>4</b>2호선</i>
+          <i><b>5</b>펑양루 약국</i><i><b>6</b>차이나모바일</i><i><b>7</b>런지병원</i><i><b>8</b>공항 복귀</i>
+        </span>
+        <span class="d16-cta" id="d16Cta">▾ 사진으로 8단계 펼쳐 보기</span>
+      </button>
+
+      <div class="d16-body" id="d16Body" hidden>
+        <p class="d16-lead">푸동공항 <b>T2 착륙 → 시내 약국·통신사·병원 → T2 귀국</b>까지 여덟 단계. 표지판과 열차 색만 따라가면 됩니다. 결제는 <b>알리페이</b> 한 가지로 통일하고, 지하철은 <b>出行 → 上海地铁乘车码</b>, 자기부상만 <b>종이 티켓</b>이 쌉니다.</p>
+
+        <!-- 1 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">1</div>
+            <div class="d16-t"><b>푸동공항 T2 도착 — 2F 국제선 도착장</b><span>입국심사 → 수하물 → 3F 출발층 · 도보 5분</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag ex">2F 도착홀</span><span class="d16-tag ex">3F 출발층</span><span class="d16-tag">위탁 0kg면 바로</span></div>
+          <ul class="d16-l">
+            <li>비행기에서 내려 <b>국제선 도착장(2F)</b> → <b>입국심사(边检)</b> → 수하물 벨트(<b>2A</b> 국제선) → <b>세관(海关)</b> 순서입니다. 위탁 짐이 없으면 입국심사 뒤 바로 도착홀.</li>
+            <li>도착홀(Arrival Hall)에 나오면 <b>왼쪽이 T1 방면</b>. 천장의 <span class="zh">出发层 Departures</span> 표지판을 따라 <b>에스컬레이터로 한 층 위(3F)</b> — 체크인 카운터가 있는 층입니다.</li>
+            <li>3F에 올라서면 정면이 <b>체크인 아일랜드 A~M</b>이 늘어선 큰 홀. 가운데 <b>? 안내데스크</b>가 기준점이고, 그 옆이 <b>I ❤ SH</b> 포토존입니다.</li>
+            <li>T2 도착홀에도 <b><span class="zh">地铁</span> Metro · <span class="zh">磁浮</span> Maglev</b> 표지판이 있습니다. 3단계·8단계에서 다시 내려오니 위치를 기억해 두세요.</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="images/t2-arrival-hall.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="상하이 푸동공항 제2터미널 2층 도착홀 내부 — 밝은 천장과 안내 표지판">
+            <figcaption><b>① T2 2F 도착홀</b>여기서 <b>出发层(3F)</b> 표지판을 따라 한 층 올라갑니다.<em>사진 Windmemories / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/t2-arrival-2f.jpg" width="1100" height="348" loading="lazy" decoding="async" alt="푸동공항 T2 2층 배치도 — 국제선 수하물 2A, 국내선 2C·2D, Arrival Hall, To Terminal 1, 지하철 아이콘">
+            <figcaption><b>② 2F 배치도</b>국제선은 <b>2A</b> 수하물 벨트 → <b>Arrival Hall</b>. 왼쪽 화살표가 <b>T1 방면</b>, 오른쪽 아래 지하철 아이콘이 <b>地铁·磁浮</b> 가는 길입니다.<em>도면 China Airline Travel (chinairlinetravel.com) 공항 안내도</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 2 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">2</div>
+            <div class="d16-t"><b>춘추항공 직영 카운터 — 3F <span class="zh">售票柜台</span></b><span>1순위 J · 2순위 M · 참고 A(20번 문 앞)</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag ex">3F 출발층</span><span class="d16-tag">J 아일랜드</span><span class="d16-tag">여권 원본</span><span class="d16-tag won">04:30 오픈</span></div>
+          <ul class="d16-l">
+            <li>공항공사 고시 기준 <b>춘추항공(9C) 체크인 카운터는 <span class="zh">J·M</span></b>. 국제선은 <b>J 아일랜드</b>가 1순위로, <b>04:30부터 막편까지</b> 열려 있습니다(춘추 안내 기준 · 당일 현장 확인).</li>
+            <li>J가 붐비면 <b>M 아일랜드</b>(04:30~11:00). M은 원래 국내선 구역이라 <b>국제선 창구가 닫혀 있으면</b> 곧바로 J로 돌아오세요.</li>
+            <li>발권·예약 변경은 <b>A 아일랜드 <span class="zh">20号门</span> 앞 판매 카운터(<span class="zh">售票柜台</span>)</b>. 체크인 카운터와 다른 곳이니 좌석·예약 손볼 일이 있으면 여기로.</li>
+            <li>창구에 낼 것: <b>여권 원본</b> + 예약 확인서 + 요청 사항을 적은 종이(중국어). 여러 명분을 한 번에 요청할 때는 <b>여권을 한데 묶어</b> 내밀면 빨리 끝납니다.</li>
+            <li>기준점은 <b>? 안내데스크</b>. J는 안내데스크에서 <b>왼쪽(국내선 M·L·K 옆)</b>, A는 <b>오른쪽 끝(20번 출입구 쪽)</b>입니다.</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="images/t2-departure-hall.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="푸동공항 T2 3층 출발층 — I Love SH 조형물과 체크인 카운터, 기둥에 G·F 아일랜드 표시">
+            <figcaption><b>③ 3F 출발층의 기준점</b><b>I ❤ SH</b> 조형물과 <b>? 안내데스크</b>. 기둥의 영문 알파벳이 아일랜드 이름입니다(G·F…).<em>사진 MNXANL / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/t2-3f-checkin.jpg" width="1000" height="469" loading="lazy" decoding="async" alt="푸동공항 T2 3층 체크인 아일랜드 배치 — 왼쪽 노란 구역 M L K J, 가운데 보라·파랑 구역 H G F E D C B A, 아래 출입구 20~29">
+            <figcaption><b>④ 아일랜드 배치</b>왼쪽 노란 구역이 <b>M·L·K·J</b>, 가운데 파란 구역이 국제선 <b>H~A</b>. 맨 아래 번호(20~29)가 출입구 — <b>A는 20번 문 쪽</b>입니다.<em>도면 China Airline Travel 공항 안내도</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/t2-3f-map.jpg" width="1200" height="561" loading="lazy" decoding="async" alt="푸동공항 T2 3층 전체 배치도 — 국제선·국내선 체크인 구역, 출입구 20~29, 국제선 탑승구 D58~D90">
+            <figcaption><b>⑤ 3F 전체 배치</b>체크인 뒤 <b>보안검색 → 출국심사 → 국제선 탑승구 D58~D90</b>. 귀국 때 다시 올라올 층이기도 합니다.<em>도면 China Airline Travel 공항 안내도</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 3 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">3</div>
+            <div class="d16-t"><b>자기부상열차 <span class="zh">磁浮</span> Maglev — 2F로 내려가 보라색 표지판</b><span>푸동공항 → 龙阳路 · 7~8분 · 40위안</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag mg">磁浮 Maglev</span><span class="d16-tag ex">2F 교통센터</span><span class="d16-tag won">40위안</span><span class="d16-tag">배차 15~20분</span></div>
+          <ul class="d16-l">
+            <li>3F에서 <b>다시 2F로 내려와</b> 천장의 <b>보라색 <span class="zh">磁浮</span> Maglev</b> 표지판을 따라 <b>T1·T2 사이 교통센터</b>로. 도보 <b>5~8분</b>(무빙워크).</li>
+            <li><b>매표 창구</b>에서 <b>당일 탑승권(보딩패스)을 제시하면 50위안 → 40위안</b>(8할). <b>항공권 1장당 1매</b>만 할인됩니다. 알리페이·위챗 결제 가능.</li>
+            <li><b>교통카드(<span class="zh">交通卡</span>)로 바로 개찰</b>해도 40위안. 다만 <b>알리페이 <span class="zh">出行</span>의 乘车码는 50위안</b>으로 할인이 없으니, 이 구간은 <b>창구에서 종이 티켓</b>이 쌉니다.</li>
+            <li>배차 <b>15~20분</b>(공항발 07:02~21:42). <b>龙阳路까지 약 7~8분</b> — 30km를 시속 300km로 달립니다.</li>
+            <li>탈 열차는 <b>흰 몸통에 청록·주황 띠, 앞에 SMT 로고</b>. 짐이 있으면 승강장 <b>뒤쪽 칸</b>이 넓습니다. 중간 정차역이 없어 <b>방향 걱정은 없습니다</b>.</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="images/maglev-pvg-station.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="푸동공항 자기부상열차역 대형 배너 — 磁浮浦东国际机场站欢迎您 / Welcome to Pudong International Airport Station">
+            <figcaption><b>⑥ 磁浮 푸동공항역</b><span class="zh">磁浮浦东国际机场站</span> 배너가 보이면 맞게 온 것. 매표소는 이 홀 옆에 있습니다.<em>사진 Jonathan Stewart(Fudoreaper) / Wikimedia Commons · CC BY-SA 3.0</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/maglev-2024.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="자기부상열차 승강장에 정차한 흰색 SMT 자기부상열차 — 유리 난간 너머 선로">
+            <figcaption><b>⑦ 승강장과 열차</b>흰 차체에 <b>SMT</b> 로고. 유리 난간 너머 선로 쪽이 승차 위치입니다.<em>사진 Coronium / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/maglev-arrive.jpg" width="1200" height="800" loading="lazy" decoding="async" alt="龙阳路역으로 진입하는 자기부상열차 — 흰 차체에 청록색·주황색 띠">
+            <figcaption><b>⑧ 열차 색</b>흰 바탕 + <b>청록·주황 띠</b>. 이 색이면 자기부상입니다.<em>사진 惭 / Wikimedia Commons · CC BY 4.0</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 4 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">4</div>
+            <div class="d16-t"><b><span class="zh">龙阳路</span>역 → 2호선 환승 (연두색 <span class="zh">2号线</span>)</b><span>환승 도보 5분 · 人民广场까지 7정거장 약 15~18분</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag l2">🟩 2号线</span><span class="d16-tag">蟠祥路 방면</span><span class="d16-tag ex">알리페이 地铁 QR</span><span class="d16-tag won">3~4위안</span></div>
+          <ul class="d16-l">
+            <li>자기부상에서 내려 <b>개찰구를 나온 뒤</b> 바닥·천장의 <b><span class="zh">2号线</span> Line 2(연두색)</b> 표지판을 따라 지하 연결 통로로. <b>도보 약 5분</b>.</li>
+            <li><span class="zh">龙阳路</span>는 <b>2·7·16·18호선 + 자기부상</b>이 만나는 큰 역 — <b>연두색</b>만 따라가면 2호선입니다.</li>
+            <li>2호선 승강장에서 <b>서쪽 방면</b> 열차 탑승. 행선지는 <b><span class="zh">蟠祥路</span></b>(옛 <span class="zh">徐泾东 → 国家会展中心</span> 표기가 바뀐 이름). 헷갈리면 <b>2号线</b>와 <b>人民广场</b> 글자만 보세요.</li>
+            <li>개찰구(<span class="zh">闸机</span>)에서 <b>알리페이 → <span class="zh">出行</span> → <span class="zh">上海地铁乘车码</span></b> QR을 대고 통과. <b>여기서부터 지하철은 QR로 계속</b> 탑니다.</li>
+            <li><b>7정거장 · 약 15~18분</b>이면 <b><span class="zh">人民广场</span></b>. 요금은 거리제 <b>3~4위안</b>. 2호선은 <b>연두색 띠</b> 열차, 전 시간 <b>8량</b> 편성입니다.</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="images/longyang-line2.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="龙阳路역 2호선 승강장 — 노란 기둥과 섬식 승강장, 벽면 역명판 龙阳路">
+            <figcaption><b>⑨ 龙阳路 2호선 승강장</b>섬식 승강장 — 양쪽 문이 열리니 <b>행선지 표시(蟠祥路 방면)</b>를 보고 타세요.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="assets/metro/04-line2-train.jpg" width="700" height="525" loading="lazy" decoding="async" alt="흰 바탕에 연두색 띠를 두른 상하이 지하철 2호선 열차">
+            <figcaption><b>⑩ 타는 열차 — 2호선</b>흰 바탕에 <b>연두색 띠</b>가 2호선 표시입니다.<em>사진 A Chinese ID / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 5 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">5</div>
+            <div class="d16-t"><b>제1의약 펑양루점 <span class="zh">第一医药 凤阳路店</span></b><span>人民广场역 9번 출구 → 도보 170m · 3분</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag ex">人民广场역 9번 출구</span><span class="d16-tag">凤阳路274号</span><span class="d16-tag">08:30–20:30</span><span class="d16-tag">여권 원본</span></div>
+          <ul class="d16-l">
+            <li><b><span class="zh">人民广场</span>역 <span class="zh">9号出口</span></b>로 나옵니다(8번 출구도 166m로 거의 같음). 3번·11번 출구는 반대편이라 한 블록 더 돕니다.</li>
+            <li>출구에서 <b><span class="zh">南京西路</span>를 따라 서쪽으로</b> → <b><span class="zh">凤阳路</span></b>로 꺾어 <b><span class="zh">274号</span></b>(지도에는 272号로 표기). <b>도보 3분</b>.</li>
+            <li>매장 <b>☎ 021-6312-8993</b> · 영업 <b>08:30–20:30</b>(당일 확인 권장).</li>
+            <li>창구에 <b>여권 원본</b>을 내고 구매. <b>한국 처방전(중국어 번역본)</b>을 함께 보여 주면 매장 제휴 <b><span class="zh">互联网医院</span> 비대면 진료</b>로 이어집니다(매장 재량).</li>
+            <li>결제는 <b>알리페이</b>. <b>인쇄 영수증(<span class="zh">发票</span>)</b>을 꼭 요청하세요 — 세관 제시용입니다.</li>
+            <li>이 매장이 막히면 <b>바로 옆 <span class="zh">凤阳路250-1</span>(푸메이)</b> 등 같은 거리 약국이 백업입니다.</li>
+          </ul>
+          <div class="d16-map">
+            <svg viewBox="0 0 320 200" role="img" aria-label="人民广场역 9번 출구에서 南京西路를 따라 凤阳路 274号 제1의약까지 도보 약 170m 3분 동선 약도">
+              <rect width="320" height="200" fill="#0a1120"/>
+              <rect x="0" y="118" width="320" height="26" fill="#1d2b42"/>
+              <text x="8" y="135" font-size="10.5" font-weight="800" fill="#cfe0f5" font-family="Helvetica,Arial,sans-serif">南京西路</text>
+              <text x="312" y="135" text-anchor="end" font-size="8.5" fill="#7d90ab" font-family="Helvetica,Arial,sans-serif">Nanjing W. Rd → 서쪽</text>
+              <rect x="0" y="44" width="320" height="22" fill="#1a2740"/>
+              <text x="8" y="59" font-size="10" font-weight="800" fill="#cfe0f5" font-family="Helvetica,Arial,sans-serif">凤阳路</text>
+              <path d="M62 118 V66 H168" fill="none" stroke="#48b8f5" stroke-width="2.4" stroke-dasharray="6 4" stroke-linecap="round"/>
+              <path d="M168 66 L160 62 M168 66 L160 70" stroke="#48b8f5" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="20" y="96" width="84" height="20" rx="6" fill="#12314c" stroke="#48b8f5" stroke-width="1.2"/>
+              <text x="62" y="110" text-anchor="middle" font-size="9.5" font-weight="800" fill="#bfe0ff" font-family="Helvetica,Arial,sans-serif">9번 출구</text>
+              <circle cx="62" cy="86" r="3" fill="#48b8f5"/>
+              <rect x="150" y="24" width="120" height="22" rx="6" fill="#123c53" stroke="#2fd3a4" stroke-width="1.2"/>
+              <text x="210" y="39" text-anchor="middle" font-size="9.5" font-weight="800" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">第一医药 凤阳路274号</text>
+              <path d="M168 66 V50" stroke="#2fd3a4" stroke-width="2"/>
+              <text x="76" y="94" font-size="9" font-weight="800" fill="#ffdf9b" font-family="Helvetica,Arial,sans-serif">약 170m · 도보 3분</text>
+              <rect x="206" y="94" width="96" height="19" rx="6" fill="#1b2942" stroke="#33465f" stroke-width="1"/>
+              <text x="254" y="107" text-anchor="middle" font-size="8.5" fill="#9fb2cb" font-family="Helvetica,Arial,sans-serif">8번 출구 166m (거의 같음)</text>
+              <text x="10" y="168" font-size="9" fill="#7d90ab" font-family="Helvetica,Arial,sans-serif">· 人民广场역(1·2·8호선) 9번·8번 출구가 가장 가깝습니다.</text>
+              <text x="10" y="184" font-size="9" fill="#7d90ab" font-family="Helvetica,Arial,sans-serif">· 3번·11번 출구는 반대편 — 한 블록 더 걷습니다.</text>
+            </svg>
+          </div>
+          <figure class="d16-fig">
+            <img src="assets/metro/14-psq-exit9.jpg" width="700" height="525" loading="lazy" decoding="async" alt="人民广场역 9번 출구 전경 — 계단 위 지하철 출입구와 역명 안내판">
+            <figcaption><b>⑪ 人民广场역 9번 출구</b>이 계단을 올라오면 <b>南京西路</b>. 왼쪽으로 꺾어 <b>凤阳路</b>로 들어가면 3분.<em>사진 Kmchang28 / Wikimedia Commons</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 6 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">6</div>
+            <div class="d16-t"><b>차이나모바일 난징시루 직영점 <span class="zh">中国移动 南京西路938号</span></b><span>南京西路역 1번 출구 → 도보 80m · 여권 원본</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag ex">南京西路역 1번 출구</span><span class="d16-tag">938号</span><span class="d16-tag">09:00–21:00</span><span class="d16-tag">무약정 확인</span></div>
+          <ul class="d16-l">
+            <li>약국에서 <b><span class="zh">人民广场</span>역</b>으로 돌아가 2호선 <b>1정거장(약 2분)</b> → <b><span class="zh">南京西路</span>역</b>. 시간이 남으면 걸어도 <b>1.2km · 15분</b>.</li>
+            <li><b><span class="zh">南京西路</span>역 1번 출구</b>(2호선)로 나오면 <b><span class="zh">南京西路·泰兴路</span> 교차로</b> — <b>938号까지 도보 80m</b>. 출구 옆 건물 번호가 <b>967</b>이니 바로 옆 블록의 <b>938</b> 간판을 찾으세요.</li>
+            <li>직영 영업점(<b><span class="zh">营业厅</span></b>) · <b>☎ 139-1751-0086</b>, 안 되면 <b>10086 → 9번</b>(24시간 영어 상담). 영업 <b>09:00–21:00</b>.</li>
+            <li>창구에서 <b>여권 원본</b> 제시 → <b>무약정(<span class="zh">无合约</span>) 요금제</b>인지 확인 → <b>국제 로밍(<span class="zh">GMKT</span>, 10086)</b> 개통 요청. 개통 뒤 <b>문자 수신 테스트</b>까지.</li>
+            <li>결제는 알리페이·위챗. <b>번호·요금제를 사진으로 남기고</b>, 개통 확인서를 받아 두세요.</li>
+            <li>인민광장 쪽이 더 가까우면 <b><span class="zh">南京西路226号</span></b> 지점(펑양루 약방 도보 2분)도 같은 직영점입니다.</li>
+          </ul>
+          <div class="d16-map">
+            <svg viewBox="0 0 320 176" role="img" aria-label="南京西路역 1번 출구에서 南京西路를 따라 938号 차이나모바일까지 도보 80m 동선 약도">
+              <rect width="320" height="176" fill="#0a1120"/>
+              <rect x="0" y="104" width="320" height="26" fill="#1d2b42"/>
+              <text x="8" y="121" font-size="10.5" font-weight="800" fill="#cfe0f5" font-family="Helvetica,Arial,sans-serif">南京西路</text>
+              <rect x="244" y="0" width="20" height="176" fill="#1a2740"/>
+              <text x="254" y="96" text-anchor="middle" font-size="9" font-weight="800" fill="#cfe0f5" font-family="Helvetica,Arial,sans-serif" transform="rotate(-90 254 96)">泰兴路</text>
+              <rect x="16" y="80" width="96" height="20" rx="6" fill="#12314c" stroke="#82bf25" stroke-width="1.2"/>
+              <text x="64" y="94" text-anchor="middle" font-size="9" font-weight="800" fill="#d9f7b0" font-family="Helvetica,Arial,sans-serif">1번 출구 (2호선)</text>
+              <path d="M64 100 V104 H236" fill="none" stroke="#48b8f5" stroke-width="2.4" stroke-dasharray="6 4" stroke-linecap="round"/>
+              <path d="M236 104 L228 100 M236 104 L228 108" stroke="#48b8f5" stroke-width="2.2" stroke-linecap="round"/>
+              <rect x="170" y="40" width="132" height="22" rx="6" fill="#123c53" stroke="#2fd3a4" stroke-width="1.2"/>
+              <text x="236" y="55" text-anchor="middle" font-size="9.5" font-weight="800" fill="#7ff0cd" font-family="Helvetica,Arial,sans-serif">中国移动 南京西路938号</text>
+              <path d="M236 62 V104" stroke="#2fd3a4" stroke-width="2"/>
+              <text x="96" y="100" font-size="9" font-weight="800" fill="#ffdf9b" font-family="Helvetica,Arial,sans-serif">도보 80m</text>
+              <text x="10" y="146" font-size="9" fill="#7d90ab" font-family="Helvetica,Arial,sans-serif">· 출구 옆 건물 번호가 967 — 938은 바로 옆 블록(泰兴路 교차로).</text>
+              <text x="10" y="162" font-size="9" fill="#7d90ab" font-family="Helvetica,Arial,sans-serif">· 2·12·13호선 南京西路역, 2호선 승강장이 가장 가깝습니다.</text>
+            </svg>
+          </div>
+          <figure class="d16-fig">
+            <img src="images/njxl-exit1.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="南京西路역 1번 출구 — 상단에 2호선 南京西路站 1号口 EXIT 표지, 왼쪽 벽에 967 건물 번호판">
+            <figcaption><b>⑫ 南京西路역 1번 출구</b>위쪽 검은 띠에 <b>南京西路站</b>·<b>1号口 EXIT</b>. 왼쪽 벽 <b>967</b> 번호판이 보이면 <b>938</b>은 바로 옆입니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+        </div>
+
+        <!-- 7 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">7</div>
+            <div class="d16-t"><b>런지병원 동원 국제의료부 <span class="zh">仁济医院东院 国际医疗部</span></b><span>6호선 上海儿童医学中心 3번 출구 → 도보 7분</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag l2">🟩 2호선</span><span class="d16-tag l6">🟪 6호선</span><span class="d16-tag ex">3번 출구</span><span class="d16-tag">北园路33号 15号楼</span></div>
+          <ul class="d16-l">
+            <li><span class="zh">南京西路</span>역 → <b>2호선 푸동공항 방면</b>으로 <b><span class="zh">世纪大道</span>역</b>(5정거장 약 12분) → <b>6호선(자주·마젠타) <span class="zh">东方体育中心</span> 방면</b> 환승 → <b><span class="zh">上海儿童医学中心</span>역</b>(4정거장 약 8분).</li>
+            <li><b>3번 출구</b>로 나와 <b><span class="zh">北园路</span> 방면 도보 약 7분</b> → <b><span class="zh">北园路33号 15号楼</span></b>. 15号楼 1층이 <b>국제의료부(<span class="zh">国际医疗部</span>)</b> — 특진·건강관리센터·국제가정의학이 함께 있는 건물입니다.</li>
+            <li>대안: <b><span class="zh">世纪大道</span>에서 4호선(보라·내환) → <span class="zh">塘桥</span>역 2번 출구 도보 10분</b>, 또는 6호선 <b><span class="zh">蓝村路</span>역 2번 출구 도보 10분</b>. 비 오는 날은 塘桥 쪽이 지붕이 많습니다.</li>
+            <li><b>일반외래는 <span class="zh">浦建路160号</span></b> — 국제의료부와 다른 건물입니다. 택시 기사에게는 <b><span class="zh">北园路33号</span></b>를 보여 주세요.</li>
+            <li>접수에 <b>여권</b>과 <b>자비진료카드(<span class="zh">自费就诊卡</span>, 빨간 카드)</b>. 카드가 없으면 1층 창구에서 새로 만듭니다(여권 지참).</li>
+            <li>진료 뒤 <b>처방전·영수증(<span class="zh">发票</span>) 인쇄본</b>을 받아 두세요 — 약국·세관 제시용입니다.</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="images/renji-campus-map.jpg" width="1200" height="900" loading="lazy" decoding="async" alt="런지병원 동원 캠퍼스 배치도 — 北园路 출입구, 15号楼 특진·건강관리센터·국제가정의학, 16号楼 보건종합루">
+            <figcaption><b>⑬ 동원 캠퍼스 배치도</b>아래쪽 <b><span class="zh">北园路</span> 출입구</b>로 들어가 <b>15号楼</b>. 15号楼가 <b>특진·건강관리센터·국제가정의학(<span class="zh">国际家庭门诊</span>)</b>입니다.<em>현장 안내판을 옮겨 그린 도해 · 방문 당일 현장 표지 우선</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="images/renji-building.jpg" width="1000" height="1048" loading="lazy" decoding="async" alt="런지병원 건물 — 붉은 벽돌 고층 병원 건물 옥상에 仁济医院 간판">
+            <figcaption><b>⑭ 런지병원(<span class="zh">仁济医院</span>)</b>옥상의 붉은 <b><span class="zh">仁济医院</span></b> 간판이 기준. 캠퍼스가 넓으니 15号楼 표지를 먼저 확인하세요.</figcaption>
+          </figure>
+        </div>
+
+        <!-- 8 -->
+        <div class="d16-step">
+          <div class="d16-sh">
+            <div class="d16-n">8</div>
+            <div class="d16-t"><b>푸동공항 T2 귀국 — 2호선 직통 또는 자기부상</b><span>런지 → T2 약 65~75분 · 국제선 2시간 30분 전 도착</span></div>
+          </div>
+          <div class="d16-tags"><span class="d16-tag l6">🟪 6호선</span><span class="d16-tag l2">🟩 2호선 14정거장</span><span class="d16-tag mg">磁浮 대안</span><span class="d16-tag won">5~6위안</span></div>
+          <ul class="d16-l">
+            <li>런지에서 <b>6호선 <span class="zh">港城路</span> 방면</b>으로 <b><span class="zh">世纪大道</span>역</b> → <b>2호선 푸동공항 방면</b> 환승 → <b><span class="zh">浦东1号2号航站楼</span>역</b>(14정거장 약 49분). 도보·환승 포함 <b>약 65~75분</b>.</li>
+            <li>2호선은 <b><span class="zh">广兰路</span> 종점</b> 열차가 섞입니다. 차내 방송에서 <b>广兰路</b>가 종점이면 <b>广兰路에서 내려 같은 승강장 건너편 열차</b>로 갈아타면 됩니다(8량).</li>
+            <li>시간이 빠듯하면 <b><span class="zh">龙阳路</span>에서 자기부상</b>: 2호선 龙阳路 하차 → 磁浮 매표(당일 탑승권 40위안) → <b>7~8분</b> 만에 공항. 2호선 49분보다 <b>30분 이상</b> 빠릅니다.</li>
+            <li>T2 도착 후 <b>3F 출발층</b> → <b>춘추 국제선 카운터 J</b> → 보안검색 → 출국심사. <b>국제선은 출발 2시간 30분 전</b> T2 도착을 기준으로 역산하세요.</li>
+            <li>짐: 약은 <b>기내 휴대</b>. 100ml 초과 젤 아이스팩은 보안검색에서 압수될 수 있습니다(당일치기면 생략).</li>
+          </ul>
+          <figure class="d16-fig">
+            <img src="assets/metro/05-century-ave-concourse.jpg" width="700" height="525" loading="lazy" decoding="async" alt="世纪大道역 환승 통로 — 2·4·6·9호선 환승 안내가 붙은 넓은 지하 통로">
+            <figcaption><b>⑮ <span class="zh">世纪大道</span> 환승</b>2·4·6·9호선이 만나는 역 — <b>노선 색</b>으로 갈래를 구분합니다. 연두 2호선, 마젠타 6호선.<em>사진 Kmchang28 / Wikimedia Commons</em></figcaption>
+          </figure>
+          <figure class="d16-fig">
+            <img src="assets/metro/03-line2-platform.jpg" width="700" height="525" loading="lazy" decoding="async" alt="푸동공항 浦东1号2号航站楼역 2호선 승강장, 벽면 역명판과 연두색 띠">
+            <figcaption><b>⑯ 종착 — <span class="zh">浦东1号2号航站楼</span></b>옛 <span class="zh">浦东国际机场</span>역이 2024-09-28부로 바뀐 이름. 앱에 옛 이름이 남아 있어도 같은 역입니다.<em>사진 Kmchang28 / Wikimedia Commons · CC BY-SA 4.0</em></figcaption>
+          </figure>
+        </div>
+
+        <div class="d16-note"><span>💡</span><span>표지판·요금·운영시간은 <b>2026-12-15 확인 기준</b>입니다. 항공사 카운터 구역과 약국·통신사 영업시간은 당일 현장에서 한 번 더 확인하세요. 지하철 QR이 안 되면 발권기에서 1회권(<b>3~6위안</b>)을 사면 됩니다.</span></div>
+        <p class="d16-cred">사진: Wikimedia Commons(각 사진 표기 · CC BY 4.0 / CC BY-SA 3.0·4.0) · 공항 배치도: China Airline Travel 공항 안내도 · 런지 배치도: 현장 안내판 도해.</p>
       </div>
     </section>
   </section>
@@ -1662,6 +2019,16 @@ if(mgToggle && mgBody){
     mgToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
     if(mgArw) mgArw.textContent = open ? '▴' : '▾';
     if(mgCta) mgCta.textContent = open ? '▴ 사진 가이드 접기' : '▾ 사진으로 단계별 보기';
+  });
+}
+const d16Toggle = $('d16Toggle'), d16Body = $('d16Body'), d16Cta = $('d16Cta'), d16Arw = $('d16Arw');
+if(d16Toggle && d16Body){
+  d16Toggle.addEventListener('click', ()=>{
+    const open = d16Body.hidden;
+    d16Body.hidden = !open;
+    d16Toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if(d16Arw) d16Arw.textContent = open ? '▴' : '▾';
+    if(d16Cta) d16Cta.textContent = open ? '▴ 12/16 동선 접기' : '▾ 사진으로 8단계 펼쳐 보기';
   });
 }
 document.addEventListener('click', (e)=>{

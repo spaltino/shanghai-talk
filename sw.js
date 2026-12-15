@@ -1,7 +1,7 @@
 /* 상하이 소통카드 — 오프라인 캐시
    페이지(문서)는 네트워크 우선 + 3.5초 타임아웃 후 캐시로 폴백:
    온라인이면 항상 최신, 중국처럼 느리거나 막혀도 저장된 화면으로 바로 뜹니다. */
-const CACHE = 'shanghai-talk-v37';
+const CACHE = 'shanghai-talk-v38';
 const ASSETS = [
   './', './index.html', './manifest.json', './icon.svg',
   './assets/banner.webp',
@@ -19,7 +19,21 @@ const ASSETS = [
   './assets/metro/10-pvg-metro-sign.jpg',
   './assets/metro/11-century-transfer-sign.jpg',
   './assets/metro/12-line2-platform-2026.jpg',
-  './assets/metro/13-line6-platform-2025.jpg'
+  './assets/metro/13-line6-platform-2025.jpg',
+  './assets/metro/14-psq-exit9.jpg',
+  /* 📍 12/16 동선 · 사진 13장 (오프라인에서도 열리도록 미리 캐시) */
+  './images/t2-arrival-hall.jpg',
+  './images/t2-arrival-2f.jpg',
+  './images/t2-departure-hall.jpg',
+  './images/t2-3f-checkin.jpg',
+  './images/t2-3f-map.jpg',
+  './images/maglev-pvg-station.jpg',
+  './images/maglev-2024.jpg',
+  './images/maglev-arrive.jpg',
+  './images/longyang-line2.jpg',
+  './images/njxl-exit1.jpg',
+  './images/renji-campus-map.jpg',
+  './images/renji-building.jpg'
 ];
 const TIMEOUT = 3500;
 
